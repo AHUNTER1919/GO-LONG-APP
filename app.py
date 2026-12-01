@@ -936,7 +936,7 @@ high margins, share buybacks good for long term investors
 
 **My take:** Earnings being reported December 2nd, if numbers are better than expectations could see stock move higher
 low valuation, cash generation and shareholder returns all attractive to value investor
-
+""")
 
 elif page == "Backtest":
     sectors, min_cap = universe_controls("bt_")
