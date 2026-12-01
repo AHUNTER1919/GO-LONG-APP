@@ -861,10 +861,81 @@ elif page == "Value Screener":
         st.info("Write your own investment case for your top names: what the screen found, what in the business "
                 "explains it, why the market may be wrong, and what would change your mind.")
         st.markdown("""
-**[TICKER] · [Company]**: *your analysis here*
+#### Section 1 · Bath & Body Works (BBWI)
 
-**[TICKER] · [Company]**: *your analysis here*
-""")
+**What the screen found**
+
+- Final score **83.5** (#1) · Value 94 · Quality 81 · Signals 69
+- EBIT/EV **15.2%** · FCF/EV **11.3%** · GPA **0.63**
+- Shares outstanding **down 6.9%** (buybacks) · Insiders net buyers **+10.2%** · Short interest 8.0%
+- B/M is blank because years of buybacks pushed book equity below zero, so value is measured on earnings and cash flow
+
+**Why it could be undervalued**
+
+- Q3 2026 sales slipped only 1% (USD 1.58B) while the stock is priced for decline
+- International sales up 39% and online sales growing
+- Paid down USD 542M of debt this year and approved a new USD 500M buyback
+- Still highly profitable on its assets; new CEO is running a turnaround plan
+
+**Risks**
+
+- Operating margin fell to 6.8% from 10.1%; full-year adjusted EPS guided to USD 2.60–2.80, below last year's 3.21
+- U.S. and Canada store sales down 4.3%; Q4 holiday season is make-or-break
+
+**My take:** I think it is still very profitable on its assets (GPA) and new ceo is positive case of a turnaround. It also is attractive because it paid down a lot of debt and planned buybacks.
+They have also closed a lot of stores recently to reshape the physical footprint and focus on redesign. Working towards non mall locations reflecting the shift in the consumer preference for locations. 
+
+---
+
+#### Section 2 · Deckers Outdoor (DECK)
+
+**What the screen found**
+
+- Final score **76.1** · Value 76 · Quality 81 · Signals 64
+- GPA **0.86** (highest on the board) · EBIT/EV **14.1%** · FCF/EV **11.7%** · B/M 0.23
+- Shares outstanding **down 6.8%** · Short interest 8.1%
+
+**Why it could be undervalued**
+
+- Owns HOKA and UGG: premium brands that refuse to discount, protecting margins
+- About 58.5% gross margin and 23% operating margin expected this year
+- Still growing: Q2 FY2027 revenue a record USD 1.48B (+3.5%), EPS up 27%
+- Stock fell about 10% after results and sits near its 52-week low
+
+**Risks**
+
+- HOKA growth slowing (+6.8%) and full-year sales outlook cut
+- About 3 points of Q2 gross margin came from one-time tariff refunds
+- Running-shoe competition is intensifying
+
+**My take** trading well below it's 52 week high, due to a lower sales outlook and slower growth expectations for HOKA and UGG. See it transitioning into a mature brand. Strong free cash flow
+high margins, share buybacks good for long term investors 
+
+---
+
+#### Section 3 · Signet Jewelers (SIG)
+
+**What the screen found**
+
+- Final score **74.6** · Value 85 · Quality 68 · Signals 68
+- B/M **0.48** · EBIT/EV **11.7%** · FCF/EV **11.9%** · GPA 0.45
+- Shares outstanding **down 6.5%** · Short interest **15.1%**
+
+**Why it could be undervalued**
+
+- Same-store sales up 2.2% and Q2 adjusted EPS up to USD 2.19 from 1.61
+- Raised full-year adjusted EPS guidance to USD 10.45–12.15
+- Aggressive buybacks (USD 700M authorization) and a higher dividend
+- High short interest: if results keep beating, short sellers buying back could push the stock up
+
+**Risks**
+
+- Jewelry is a discretionary purchase that suffers in a slowdown
+- Lab-grown diamonds pushing prices down; closing stores (53 this year)
+- Total sales flat; Q3 results due soon
+
+**My take:** Earnings being reported December 2nd, if numbers are better than expectations could see stock move higher
+low valuation, cash generation and shareholder returns all attractive to value investor
 
 
 elif page == "Backtest":
