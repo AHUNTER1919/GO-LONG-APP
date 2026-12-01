@@ -1,0 +1,758 @@
+ticker,name,sector,industry,market_cap,shares_outstanding,short_pct_float,shares_short,financial_currency,insider_buys_6m,insider_sells_6m,insider_net_shares_6m,insider_net_pct_6m,exchange,activist_13d_24m
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,Internet Retail,2810052345856.0,10813138306.0,0.010299999,101201166.0,USD,61.0,67.0,489269.0,0.001,NMS,0
+TSLA,"Tesla, Inc.",Consumer Cyclical,Auto Manufacturers,1667214082048.0,3952757946.0,0.0196,63648572.0,USD,6.0,6.0,303966646.0,0.759,NMS,0
+WMT,Walmart Inc.,Consumer Defensive,Discount Stores,1008220504064.0,7933746241.0,0.0189,83355740.0,USD,20.0,17.0,-6468459.0,-0.002,NMS,4
+COST,Costco Wholesale Corporation,Consumer Defensive,Discount Stores,475451162624.0,443129349.0,0.0212,9382635.0,USD,23.0,5.0,62466.0,0.16399999,NMS,0
+KO,The Coca-Cola Company,Consumer Defensive,Beverages - Non-Alcoholic,403970129920.0,4301902335.0,0.0139999995,59831289.0,USD,14.0,15.0,-61654.0,-0.0,NYQ,2
+PG,The Procter & Gamble Company,Consumer Defensive,Household & Personal Products,397801127936.0,2317783143.0,0.0117999995,27351140.0,USD,48.0,27.0,88516.0,0.032,NYQ,0
+HD,"The Home Depot, Inc.",Consumer Cyclical,Home Improvement Retail,356333027328.0,997852247.0,0.0145000005,12998220.0,USD,6.0,7.0,-2456.0,-0.003,NYQ,0
+PM,Philip Morris International Inc.,Consumer Defensive,Tobacco,279677370368.0,1558655629.0,0.009,13973430.0,USD,0.0,0.0,0.0,,NYQ,0
+TM,Toyota Motor Corporation,Consumer Cyclical,Auto Manufacturers,250318176256.0,1173604837.0,0.0011999999,1364311.0,JPY,0.0,0.0,0.0,,NYQ,2
+BABA,Alibaba Group Holding Limited,Consumer Cyclical,Internet Retail,220439085056.0,2487744939.0,0.0164,40071767.0,CNY,0.0,0.0,0.0,,NYQ,2
+PEP,"PepsiCo, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,191512821760.0,1362741092.0,0.0252,30806675.0,USD,18.0,1.0,30631.0,0.011,NMS,0
+MCD,McDonald's Corporation,Consumer Cyclical,Restaurants,191451185152.0,705784744.0,0.019,12037272.0,USD,2.0,3.0,-462.0,-0.0,NYQ,0
+BUD,Anheuser-Busch InBev SA/NV,Consumer Defensive,Beverages - Brewers,152804409344.0,1747086968.0,0.0070999996,6237779.0,USD,0.0,0.0,0.0,,NYQ,2
+TJX,"The TJX Companies, Inc.",Consumer Cyclical,Apparel Retail,150869491712.0,1104704446.0,0.015700001,17246242.0,USD,8.0,6.0,-89448.0,-0.044,NYQ,0
+UL,Unilever PLC,Consumer Defensive,Household & Personal Products,139269013504.0,2153366959.0,,7060510.0,EUR,0.0,0.0,0.0,,NYQ,0
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,Home Improvement Retail,133293768704.0,561047916.0,0.0223,11269619.0,USD,8.0,3.0,-1721.0,-0.001,NYQ,0
+BTI,British American Tobacco p.l.c.,Consumer Defensive,Tobacco,128290004992.0,2146215030.0,0.0025,4272579.0,GBP,0.0,0.0,0.0,,NYQ,2
+MO,"Altria Group, Inc.",Consumer Defensive,Tobacco,125606125568.0,1663436915.0,0.0238,39568194.0,USD,0.0,0.0,0.0,,NYQ,1
+PDD,PDD Holdings Inc.,Consumer Cyclical,Internet Retail,125273128960.0,1423396462.0,0.0322,27805003.0,CNY,2.0,1.0,1584.0,0.0,NMS,0
+SBUX,Starbucks Corporation,Consumer Cyclical,Restaurants,124122800128.0,1140100000.0,0.0509,52242079.0,USD,7.0,9.0,147236.0,0.094,NMS,0
+BKNG,Booking Holdings Inc.,Consumer Cyclical,Travel Services,111086649344.0,743701257.0,0.0211,15671654.0,USD,11.0,11.0,-116600.0,-0.078,NMS,0
+ABNB,"Airbnb, Inc.",Consumer Cyclical,Travel Services,110116839424.0,424579862.0,0.0322,13513951.0,USD,44.0,42.0,10165504.0,-2.464,NMS,0
+MAR,"Marriott International, Inc.",Consumer Cyclical,Lodging,109817905152.0,257504397.0,0.0297,6784742.0,USD,2.0,6.0,-29173.0,-0.001,NMS,1
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,Travel Services,88408506368.0,267470925.0,0.0629,11507876.0,USD,3.0,4.0,-571952.0,-0.033,NYQ,0
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,Confectioners,83830145024.0,1265838379.0,0.028099999,31797537.0,USD,4.0,2.0,-63935.0,-0.015,NMS,0
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,Lodging,82978545664.0,222504355.0,0.0306,5892382.0,USD,19.0,3.0,7861.0,0.002,NMS,0
+MNST,Monster Beverage Corporation,Consumer Defensive,Beverages - Non-Alcoholic,82763603968.0,1957511922.0,0.033800002,47295444.0,USD,2.0,1.0,2690.0,0.0,NMS,1
+CVNA,Carvana Co.,Consumer Cyclical,Auto & Truck Dealerships,81144856576.0,722713745.0,0.1368,73566410.0,USD,23.0,26.0,339134.0,0.024,NYQ,6
+MELI,"MercadoLibre, Inc.",Consumer Cyclical,Internet Retail,78586634240.0,50696802.0,0.0241,1216684.0,USD,0.0,0.0,0.0,,NMS,1
+TGT,Target Corporation,Consumer Defensive,Discount Stores,77337419776.0,452742139.0,0.0367,16571256.0,USD,2.0,6.0,-95411.0,-0.068,NYQ,0
+CL,Colgate-Palmolive Company,Consumer Defensive,Household & Personal Products,76968173568.0,794920513.0,0.0286,20379566.0,USD,7.0,5.0,-13326.0,-0.01,NYQ,0
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,Auto Parts,74518347776.0,802048733.0,0.030299999,24146633.0,USD,10.0,12.0,-1751.0,-0.0,NMS,0
+DASH,"DoorDash, Inc.",Consumer Cyclical,Internet Retail,73736675328.0,411998576.0,0.0381,15618619.0,USD,18.0,43.0,-460834.0,-0.15100001,NMS,0
+GM,General Motors Company,Consumer Cyclical,Auto Manufacturers,71794491392.0,843549423.0,0.020599999,17352848.0,USD,7.0,10.0,-118942.0,-0.064,NMS,0
+RACE,Ferrari N.V.,Consumer Cyclical,Auto Manufacturers,69242978304.0,175110274.0,0.026400002,3124146.0,EUR,0.0,0.0,0.0,,NYQ,3
+ROST,"Ross Stores, Inc.",Consumer Cyclical,Apparel Retail,67832676352.0,319453110.0,0.031600002,8655080.0,USD,4.0,3.0,-53782.0,-0.008,NMS,0
+KMB,Kimberly-Clark Corporation,Consumer Defensive,Household & Personal Products,65764515840.0,613675314.0,0.0467,26735278.0,USD,0.0,0.0,0.0,,NMS,0
+DEO,Diageo plc,Consumer Defensive,Beverages - Wineries & Distilleries,55600685056.0,556897934.0,0.0064999997,3617083.0,USD,0.0,0.0,0.0,,NYQ,0
+NKE,"NIKE, Inc.",Consumer Cyclical,Footwear & Accessories,52483383296.0,1203921077.0,0.0861,82290318.0,USD,27.0,13.0,3296726.0,0.127,NYQ,0
+AZO,"AutoZone, Inc.",Consumer Cyclical,Auto Parts,51935072256.0,16094341.0,0.0304,488040.0,USD,5.0,2.0,4074.0,0.063,NYQ,0
+CCEP,Coca-Cola Europacific Partners PLC,Consumer Defensive,Beverages - Non-Alcoholic,50624495616.0,438459164.0,0.0951,13465116.0,EUR,0.0,0.0,0.0,,NMS,0
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,Beverages - Non-Alcoholic,48917225472.0,1427615017.0,0.0557,67936046.0,USD,5.0,2.0,43480.0,0.001,NMS,2
+F,Ford Motor Company,Consumer Cyclical,Auto Manufacturers,48757186560.0,3922365390.0,0.0,10185.0,USD,0.0,0.0,0.0,,NYQ,0
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,Restaurants,48138625024.0,1264975000.0,0.0292,32634756.0,USD,11.0,1.0,140235.0,0.015,NYQ,0
+EBAY,eBay Inc.,Consumer Cyclical,Internet Retail,47583211520.0,439000000.0,0.031,13579049.0,USD,31.0,17.0,-28179.0,-0.001,NMS,5
+VIK,Viking Holdings Ltd,Consumer Cyclical,Travel Services,44616056832.0,314651000.0,0.044099998,9024214.0,USD,0.0,0.0,0.0,,NYQ,1
+HMC,"Honda Motor Co., Ltd.",Consumer Cyclical,Auto Manufacturers,44354441216.0,1297672335.0,0.0015,1955139.0,JPY,0.0,0.0,0.0,,NYQ,0
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,Restaurants,43739574272.0,268258657.0,0.0539,12622011.0,USD,11.0,19.0,3010.0,0.0069999998,NYQ,0
+SE,Sea Limited,Consumer Cyclical,Internet Retail,43195473920.0,566956729.0,0.0349,11440872.0,USD,5.0,125.0,-2582376.0,-0.015,NYQ,1
+FMX,"Fomento Económico Mexicano, S.A.B. de C.V.",Consumer Defensive,Beverages - Brewers,43062136832.0,340681468.0,,2871716.0,MXN,0.0,0.0,0.0,,NYQ,1
+ABEV,Ambev S.A.,Consumer Defensive,Beverages - Brewers,42619752448.0,15414015196.0,,107507357.0,BRL,0.0,0.0,0.0,,NYQ,0
+EL,The Estée Lauder Companies Inc.,Consumer Defensive,Household & Personal Products,41943375872.0,247823116.0,0.028399998,7009071.0,USD,13.0,9.0,-125062.0,-0.094,NYQ,9
+JBS,JBS N.V.,Consumer Defensive,Packaged Foods,40672980992.0,776405057.0,0.1731,41128453.0,USD,0.0,0.0,0.0,,NYQ,0
+DHI,"D.R. Horton, Inc.",Consumer Cyclical,Residential Construction,39906529280.0,267595589.0,0.0655,13115613.0,USD,0.0,0.0,0.0,,NYQ,0
+CCL,Carnival Corporation Ltd.,Consumer Cyclical,Travel Services,39921475584.0,1344610129.0,0.0293,36585813.0,USD,0.0,0.0,0.0,,NYQ,1
+SYY,Sysco Corporation,Consumer Defensive,Food Distribution,39694254080.0,492270756.0,0.0353,15198333.0,USD,36.0,3.0,273154.0,0.42,NYQ,0
+KR,The Kroger Co.,Consumer Defensive,Grocery Stores,39037911040.0,590588700.0,0.0498,29259578.0,USD,11.0,2.0,-7501.0,-0.0,NYQ,0
+JD,"JD.com, Inc.",Consumer Cyclical,Internet Retail,35146760192.0,1350500000.0,0.015800001,21128868.0,CNY,0.0,0.0,0.0,,NMS,5
+HSY,The Hershey Company,Consumer Defensive,Confectioners,35028869120.0,146366875.0,0.088999994,11102009.0,USD,27.0,55.0,-1192512.0,-0.677,NYQ,0
+QSR,Restaurant Brands International Inc.,Consumer Cyclical,Restaurants,34334638080.0,348350731.0,0.049000002,14663533.0,USD,2.0,3.0,17736.0,0.004,NYQ,6
+SN,"SharkNinja, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",33591187456.0,140911501.0,0.1191,7440798.0,USD,12.0,11.0,-725607.0,-0.012999999,NYQ,0
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,Farm Products,32305393664.0,475919192.0,0.0383,13844161.0,USD,0.0,0.0,0.0,,NYQ,0
+DG,Dollar General Corporation,Consumer Defensive,Discount Stores,29666891776.0,220616790.0,0.0257,5017875.0,USD,1.0,1.0,-3931.0,-0.006,NYQ,0
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,Travel Services,29408798720.0,113050852.0,0.1087,9961707.0,USD,21.0,6.0,97653.0,0.141,NMS,1
+KHC,The Kraft Heinz Company,Consumer Defensive,Packaged Foods,29347002368.0,1183828946.0,0.1228,105135236.0,USD,0.0,0.0,0.0,,NYQ,1
+CPNG,"Coupang, Inc.",Consumer Cyclical,Internet Retail,29115875328.0,1634494648.0,0.06,76843996.0,USD,6.0,3.0,-89671.0,-0.008,NYQ,0
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,Specialty Retail,27570874368.0,42757471.0,0.0463,1977792.0,USD,9.0,3.0,3049.0,0.027,NMS,0
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,Restaurants,27458729984.0,113143224.0,0.0888,7475403.0,USD,18.0,8.0,66067.0,0.241,NYQ,0
+DLTR,"Dollar Tree, Inc.",Consumer Defensive,Discount Stores,26413588480.0,185919516.0,0.0677,10036760.0,USD,9.0,3.0,-1623255.0,-0.84599996,NMS,2
+TPR,"Tapestry, Inc.",Consumer Cyclical,Luxury Goods,26126868480.0,196516496.0,0.0865,16926032.0,USD,25.0,7.0,643469.0,4.23,NYQ,0
+CHD,"Church & Dwight Co., Inc.",Consumer Defensive,Household & Personal Products,26050856960.0,236032052.0,0.0552,11322946.0,USD,20.0,16.0,4271.0,0.009,NYQ,0
+IHG,InterContinental Hotels Group PLC,Consumer Cyclical,Lodging,25805694976.0,144926962.0,0.0044,304044.0,USD,0.0,0.0,0.0,,NYQ,0
+CASY,"Casey's General Stores, Inc.",Consumer Cyclical,Specialty Retail,25764931584.0,36960167.0,0.0713,2354366.0,USD,25.0,8.0,86177.0,0.677,NMS,0
+TCOM,Trip.com Group Limited,Consumer Cyclical,Travel Services,25691971584.0,629705222.0,0.0161,9940656.0,CNY,0.0,0.0,0.0,,NMS,2
+RL,Ralph Lauren Corporation,Consumer Cyclical,Apparel Manufacturing,24178212864.0,37220433.0,0.0688,2218513.0,USD,38.0,6.0,273441.0,0.219,NYQ,0
+KOF,"Coca-Cola FEMSA, S.A.B. de C.V.",Consumer Defensive,Beverages - Non-Alcoholic,24107051008.0,210083226.0,,314546.0,MXN,0.0,0.0,0.0,,NYQ,0
+STZ,"Constellation Brands, Inc.",Consumer Defensive,Beverages - Brewers,24030687232.0,169198487.0,0.0556,8233369.0,USD,12.0,11.0,-1788309.0,-0.078,NYQ,0
+LVS,Las Vegas Sands Corp.,Consumer Cyclical,Resorts & Casinos,23766061056.0,626990133.0,0.19,20222905.0,USD,0.0,0.0,0.0,,NYQ,4
+WSM,"Williams-Sonoma, Inc.",Consumer Cyclical,Specialty Retail,23685048320.0,117067205.0,0.0523,6053036.0,USD,13.0,7.0,-52383.0,-0.04,NYQ,0
+USFD,US Foods Holding Corp.,Consumer Defensive,Food Distribution,23659030528.0,214691759.0,0.0808,15309149.0,USD,3.0,2.0,267246.0,0.368,NYQ,0
+PHM,"PulteGroup, Inc.",Consumer Cyclical,Residential Construction,23567706112.0,184086754.0,0.0608,8310434.0,USD,0.0,0.0,0.0,,NYQ,0
+PKG,Packaging Corporation of America,Consumer Cyclical,Packaging & Containers,22153834496.0,89094661.0,0.0334,2559440.0,USD,0.0,0.0,0.0,,NYQ,0
+SW,Smurfit Westrock Plc,Consumer Cyclical,Packaging & Containers,22051115008.0,524526976.0,0.0514,23678266.0,USD,0.0,0.0,0.0,,NYQ,0
+BBY,"Best Buy Co., Inc.",Consumer Cyclical,Specialty Retail,21551618048.0,209727698.0,0.0928,17246746.0,USD,20.0,7.0,-1806996.0,-0.116000004,NYQ,2
+TSN,"Tyson Foods, Inc.",Consumer Defensive,Farm Products,21260957696.0,274521161.0,0.0417,11192635.0,USD,19.0,1.0,784958.0,0.092,NYQ,1
+AMCR,Amcor plc,Consumer Cyclical,Packaging & Containers,20944701440.0,461845690.0,0.05,23025976.0,USD,0.0,0.0,0.0,,NYQ,0
+TSCO,Tractor Supply Company,Consumer Cyclical,Specialty Retail,20035094528.0,518573690.0,0.071100004,32215872.0,USD,0.0,0.0,0.0,,NMS,0
+LEN,Lennar Corporation,Consumer Cyclical,Residential Construction,19159296000.0,207876222.0,0.0023,408719.0,USD,0.0,0.0,0.0,,NYQ,7
+AS,"Amer Sports, Inc.",Consumer Cyclical,Leisure,18184847360.0,581822024.0,0.0941,13275575.0,USD,4.0,5.0,259176.0,0.001,NYQ,6
+RIVN,"Rivian Automotive, Inc.",Consumer Cyclical,Auto Manufacturers,18212231168.0,1459886616.0,0.1552,178005114.0,USD,16.0,6.0,3953871.0,0.008,NMS,0
+ROL,"Rollins, Inc.",Consumer Cyclical,Personal Services,17905186816.0,478045280.0,0.0805,23333231.0,USD,0.0,0.0,0.0,,NYQ,2
+H,Hyatt Hotels Corporation,Consumer Cyclical,Lodging,17825366016.0,40754281.0,0.32930002,5108846.0,USD,5.0,8.0,-123587.0,-0.043,NYQ,10
+GIS,"General Mills, Inc.",Consumer Defensive,Packaged Foods,17837162496.0,534687144.0,0.0954,39202619.0,USD,48.0,2.0,574115.0,0.58599997,NYQ,0
+BG,Bunge Global SA,Consumer Defensive,Farm Products,17745305600.0,192142343.0,0.063,8311232.0,USD,0.0,0.0,0.0,,NYQ,2
+PFGC,Performance Food Group Company,Consumer Defensive,Food Distribution,17326319616.0,157784532.0,0.0475,4664510.0,USD,20.0,22.0,172685.0,0.027,NYQ,0
+IP,International Paper Company,Consumer Cyclical,Packaging & Containers,17283577856.0,529602540.0,0.1676,48542487.0,USD,0.0,0.0,0.0,,NYQ,0
+BALL,Ball Corporation,Consumer Cyclical,Packaging & Containers,17228697600.0,260291542.0,0.0402,8976892.0,USD,0.0,0.0,0.0,,NYQ,2
+GPC,Genuine Parts Company,Consumer Cyclical,Auto Parts,17153124352.0,137864682.0,0.051599998,6200532.0,USD,1.0,1.0,39440.0,0.059,NYQ,0
+YUMC,"Yum China Holdings, Inc.",Consumer Cyclical,Restaurants,17167522816.0,334845361.0,0.017,5685139.0,USD,20.0,6.0,97700.0,0.074,NYQ,0
+MGA,Magna International Inc.,Consumer Cyclical,Auto Parts,16543830016.0,258383499.0,0.0343,8842769.0,USD,0.0,0.0,0.0,,NYQ,0
+HTHT,H World Group Limited,Consumer Cyclical,Lodging,16467346432.0,315405987.0,0.049099997,11867255.0,CNY,0.0,0.0,0.0,,NMS,2
+HAS,"Hasbro, Inc.",Consumer Cyclical,Leisure,15619854336.0,139862589.0,0.0588,7219003.0,USD,15.0,11.0,-37868.0,-0.045,NMS,0
+NVR,"NVR, Inc.",Consumer Cyclical,Residential Construction,15301385216.0,2645788.0,0.0958,165938.0,USD,0.0,0.0,0.0,,NYQ,0
+BURL,"Burlington Stores, Inc.",Consumer Cyclical,Apparel Retail,14896082944.0,62530779.0,0.095699996,3233397.0,USD,4.0,9.0,-10358.0,-0.029000001,NYQ,0
+SGI,Somnigroup International Inc.,Consumer Cyclical,"Furnishings, Fixtures & Appliances",14376805376.0,230249931.0,0.10520001,20413729.0,USD,0.0,0.0,0.0,,NYQ,0
+COKE,"Coca-Cola Consolidated, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,14137257984.0,56517334.0,0.063200004,2569816.0,USD,0.0,0.0,0.0,,NMS,2
+AVY,Avery Dennison Corporation,Consumer Cyclical,Packaging & Containers,14122526720.0,75511437.0,0.0309,1993901.0,USD,1.0,2.0,-4863.0,-0.01,NYQ,0
+PAG,"Penske Automotive Group, Inc.",Consumer Cyclical,Auto & Truck Dealerships,14009586688.0,65661728.0,0.1333,2316615.0,USD,0.0,0.0,0.0,,NYQ,5
+W,Wayfair Inc.,Consumer Cyclical,Internet Retail,13801675776.0,115862125.0,0.1042,9007599.0,USD,11.0,17.0,-739146.0,-0.20899999,NYQ,0
+SJM,The J. M. Smucker Company,Consumer Defensive,Packaged Foods,13687633920.0,106951351.0,0.0377,3939171.0,USD,8.0,7.0,47210.0,0.02,NYQ,0
+TOL,"Toll Brothers, Inc.",Consumer Cyclical,Residential Construction,13591682048.0,92147000.0,0.0583,4225128.0,USD,1.0,2.0,-7500.0,-0.011,NYQ,0
+DKS,"DICK'S Sporting Goods, Inc.",Consumer Cyclical,Specialty Retail,13507943424.0,65355923.0,0.2251,11031381.0,USD,0.0,0.0,0.0,,NYQ,3
+CART,Maplebear Inc.,Consumer Cyclical,Internet Retail,13499746304.0,236630090.0,0.0952,14415512.0,USD,8.0,22.0,3104205.0,0.136,NMS,5
+BF-A,Brown-Forman Corporation,Consumer Defensive,Beverages - Wineries & Distilleries,13288708096.0,168480849.0,0.0139,619119.0,USD,0.0,0.0,0.0,,NYQ,1
+CLX,The Clorox Company,Consumer Defensive,Household & Personal Products,13265034240.0,121147396.0,0.090100005,9473828.0,USD,0.0,0.0,0.0,,NYQ,0
+CCK,"Crown Holdings, Inc.",Consumer Cyclical,Packaging & Containers,13234144256.0,108051473.0,0.0225,2140176.0,USD,13.0,2.0,-17925.0,-0.018,NYQ,0
+GME,GameStop Corp.,Consumer Cyclical,Specialty Retail,13074143232.0,504500990.0,0.0883,41054446.0,USD,9.0,5.0,3490947.0,0.087,NYQ,17
+MKC-V,"McCormick & Company, Incorporated",Consumer Defensive,Packaged Foods,13085950976.0,14522864.0,0.00029999999,2313.0,USD,0.0,0.0,0.0,,NYQ,4
+BJ,"BJ's Wholesale Club Holdings, Inc.",Consumer Defensive,Discount Stores,12281415680.0,126287049.0,0.0548,6873471.0,USD,12.0,11.0,-47408.0,-0.056999996,NYQ,0
+TXRH,"Texas Roadhouse, Inc.",Consumer Cyclical,Restaurants,12170225664.0,65625375.0,0.0428,2799002.0,USD,5.0,8.0,-16434.0,-0.056999996,NMS,0
+HRL,Hormel Foods Corporation,Consumer Defensive,Packaged Foods,12140737536.0,550350800.0,0.0766,22355203.0,USD,3.0,1.0,3875.0,0.001,NYQ,0
+LULU,lululemon athletica inc.,Consumer Cyclical,Apparel Retail,11949766656.0,105594064.0,0.1245,13118677.0,USD,0.0,0.0,0.0,,NMS,19
+FLUT,Flutter Entertainment plc,Consumer Cyclical,Gambling,11938000896.0,173871245.0,0.103599995,14612521.0,USD,14.0,10.0,38651.0,0.001,NYQ,0
+LI,Li Auto Inc.,Consumer Cyclical,Auto Manufacturers,11741953024.0,804674894.0,0.054,27928744.0,CNY,0.0,0.0,0.0,,NMS,0
+FIVE,"Five Below, Inc.",Consumer Cyclical,Specialty Retail,11728711680.0,55054035.0,0.0463,2524518.0,USD,22.0,5.0,-4826.0,-0.005,NMS,0
+MICC,The Magnum Ice Cream Company N.V.,Consumer Defensive,Packaged Foods,11704810496.0,603807595.0,,8745105.0,EUR,0.0,0.0,0.0,,NYQ,0
+DPZ,"Domino's Pizza, Inc.",Consumer Cyclical,Restaurants,11551778816.0,32896056.0,0.0717,2070995.0,USD,11.0,8.0,-1796.0,-0.011,NMS,0
+DECK,Deckers Outdoor Corporation,Consumer Cyclical,Footwear & Accessories,10933705728.0,133479987.0,0.081099994,9616172.0,USD,0.0,0.0,0.0,,NYQ,0
+STLA,Stellantis N.V.,Consumer Cyclical,Auto Manufacturers,10775761920.0,2904596446.0,0.0647,187780374.0,EUR,0.0,0.0,0.0,,NYQ,4
+LTH,"Life Time Group Holdings, Inc.",Consumer Cyclical,Leisure,10659682304.0,224603501.0,0.0652,11254963.0,USD,7.0,22.0,-31787995.0,-0.625,NYQ,15
+ALSN,"Allison Transmission Holdings, Inc.",Consumer Cyclical,Auto Parts,10519714816.0,82133940.0,0.0368,2174499.0,USD,3.0,3.0,-507.0,-0.001,NYQ,0
+ONON,On Holding AG,Consumer Cyclical,Footwear & Accessories,10442187776.0,302025490.0,0.098500006,24762153.0,CHF,14.0,3.0,155886.0,0.001,NYQ,0
+BWA,BorgWarner Inc.,Consumer Cyclical,Auto Parts,10412209152.0,200814060.0,0.0353,6175176.0,USD,3.0,8.0,-76468.0,-0.058000002,NYQ,0
+SCI,Service Corporation International,Consumer Cyclical,Personal Services,9717374976.0,135907343.0,0.0465,5493295.0,USD,3.0,3.0,0.0,0.0,NYQ,0
+LEVI,Levi Strauss & Co.,Consumer Cyclical,Apparel Manufacturing,9383503872.0,99502081.0,0.1011,9950051.0,USD,27.0,10.0,253338.0,0.027,NYQ,0
+MUSA,Murphy USA Inc.,Consumer Cyclical,Specialty Retail,9060815872.0,18099913.0,0.061300002,1073457.0,USD,4.0,7.0,-2799.0,-0.002,NYQ,0
+DKNG,DraftKings Inc.,Consumer Cyclical,Gambling,8784871424.0,498291090.0,0.090100005,43633934.0,USD,21.0,2.0,1540822.0,0.037,NMS,0
+MGM,MGM Resorts International,Consumer Cyclical,Resorts & Casinos,8702298112.0,253010547.0,0.1659,20114637.0,USD,21.0,1.0,2156587.0,0.032,NYQ,7
+NCLH,Norwegian Cruise Line Holdings Ltd.,Consumer Cyclical,Travel Services,8675713024.0,459275445.0,0.1942,78723325.0,USD,0.0,0.0,0.0,,NYQ,0
+MHK,"Mohawk Industries, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",8646480896.0,58133466.0,0.2573,7458723.0,USD,2.0,16.0,-243612.0,-0.022,NYQ,0
+WYNN,"Wynn Resorts, Limited",Consumer Cyclical,Resorts & Casinos,8629718016.0,102551611.0,0.1443,12588624.0,USD,0.0,0.0,0.0,,NMS,0
+EAT,"Brinker International, Inc.",Consumer Cyclical,Restaurants,8620109824.0,41542701.0,0.1855,5190434.0,USD,35.0,18.0,104675.0,0.318,NYQ,0
+AUR,"Aurora Innovation, Inc.",Consumer Cyclical,Auto Parts,8485880832.0,1730329427.0,0.2308,259669286.0,USD,8.0,7.0,-168369253.0,-0.437,NMS,6
+ALV,"Autoliv, Inc.",Consumer Cyclical,Auto Parts,8489589760.0,72006695.0,0.081999995,5117451.0,USD,0.0,0.0,0.0,,NYQ,2
+XPEV,XPeng Inc.,Consumer Cyclical,Auto Manufacturers,8377506304.0,783622601.0,0.056900002,43167098.0,CNY,0.0,0.0,0.0,,NYQ,0
+PRMB,Primo Brands Corporation,Consumer Defensive,Beverages - Non-Alcoholic,8349952512.0,361548061.0,0.3061,27452250.0,USD,5.0,5.0,-93461779.0,-0.95199996,NYQ,7
+CELH,"Celsius Holdings, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,8228269056.0,250556309.0,0.1118,27540720.0,USD,0.0,0.0,0.0,,NCM,0
+GAP,"The Gap, Inc.",Consumer Cyclical,Apparel Retail,8231932928.0,352168241.0,0.1092,20645220.0,USD,14.0,3.0,-296959.0,-0.002,NYQ,8
+ANF,Abercrombie & Fitch Co.,Consumer Cyclical,Apparel Retail,8166071296.0,42434377.0,0.1607,4910247.0,USD,12.0,14.0,-71811.0,-0.071,NYQ,0
+VSXY,Victorias Secret & Co.,Consumer Cyclical,Apparel Retail,8078103040.0,79764039.0,0.1617,9396096.0,USD,8.0,7.0,-2499463.0,-0.231,NYQ,7
+TAP-A,Molson Coors Beverage Company,Consumer Defensive,Beverages - Brewers,8062881792.0,2563034.0,0.0007,636.0,USD,0.0,0.0,0.0,,NYQ,0
+TBBB,BBB Foods Inc.,Consumer Defensive,Discount Stores,8010191360.0,77938244.0,0.0291,2250222.0,MXN,7.0,3.0,20866540.0,-1.103,NYQ,1
+CHWY,"Chewy, Inc.",Consumer Cyclical,Internet Retail,7923996160.0,225449020.0,0.111499995,24988696.0,USD,6.0,4.0,-20735.0,-0.002,NYQ,0
+VFC,V.F. Corporation,Consumer Cyclical,Apparel Manufacturing,7925922816.0,393639062.0,0.0792,30904747.0,USD,0.0,0.0,0.0,,NYQ,0
+DAR,Darling Ingredients Inc.,Consumer Defensive,Packaged Foods,7892392448.0,154935065.0,0.040900003,6271714.0,USD,3.0,6.0,-24637.0,-0.012999999,NYQ,0
+EDU,New Oriental Education & Technology Group Inc.,Consumer Defensive,Education & Training Services,7874727424.0,155029580.0,0.0219,2129955.0,USD,8.0,2.0,266330.0,0.074,NYQ,0
+APTV,Aptiv PLC,Consumer Cyclical,Auto Parts,7755096576.0,202430074.0,0.0787,11519465.0,USD,5.0,2.0,218111.0,0.144,NYQ,0
+CROX,"Crocs, Inc.",Consumer Cyclical,Footwear & Accessories,7550576128.0,45725039.0,0.1046,3490583.0,USD,12.0,5.0,125688.0,0.095,NMS,0
+SFD,"Smithfield Foods, Inc.",Consumer Defensive,Packaged Foods,7348323328.0,393800826.0,0.1351,6250625.0,USD,15.0,3.0,714182.0,0.002,NMS,0
+KMX,"CarMax, Inc.",Consumer Cyclical,Auto & Truck Dealerships,7217081856.0,141942807.0,0.0794,9906375.0,USD,0.0,0.0,0.0,,NYQ,0
+ETSY,"Etsy, Inc.",Consumer Cyclical,Internet Retail,7066296832.0,86205886.0,0.1975,14390673.0,USD,32.0,31.0,-24325.0,-0.02,NYQ,0
+ELF,"e.l.f. Beauty, Inc.",Consumer Defensive,Household & Personal Products,7011656192.0,59147637.0,0.0749,3758832.0,USD,20.0,26.0,232069.0,0.155,NYQ,0
+LW,"Lamb Weston Holdings, Inc.",Consumer Defensive,Packaged Foods,7010269184.0,137780447.0,0.0634,7653307.0,USD,0.0,0.0,0.0,,NYQ,18
+CPB,The Campbell's Company,Consumer Defensive,Packaged Foods,6961200640.0,298956460.0,0.22729999,35298859.0,USD,0.0,0.0,0.0,,NMS,0
+CAG,"Conagra Brands, Inc.",Consumer Defensive,Packaged Foods,6808126976.0,477411517.0,0.1251,46126273.0,USD,0.0,0.0,0.0,,NYQ,0
+PPC,Pilgrim's Pride Corporation,Consumer Defensive,Packaged Foods,6733808128.0,238112010.0,0.023,5483214.0,USD,0.0,0.0,0.0,,NMS,1
+IBP,"Installed Building Products, Inc.",Consumer Cyclical,Residential Construction,6735791616.0,28015022.0,0.0858,1767747.0,USD,3.0,2.0,2806.0,0.001,NYQ,0
+CAVA,"CAVA Group, Inc.",Consumer Cyclical,Restaurants,6705061888.0,116843466.0,0.134,14758883.0,USD,16.0,8.0,-3017522.0,-0.31,NYQ,0
+RUSHB,"Rush Enterprises, Inc.",Consumer Cyclical,Auto & Truck Dealerships,6585732608.0,25003388.0,0.0647,804285.0,USD,0.0,0.0,0.0,,NMS,1
+M,"Macy's, Inc.",Consumer Cyclical,Department Stores,6547698176.0,261176646.0,0.1436,33602556.0,USD,2.0,2.0,31689.0,0.004,NYQ,0
+VFS,VinFast Auto Ltd.,Consumer Cyclical,Auto Manufacturers,6503910400.0,2339536010.0,0.047,2332553.0,VND,0.0,0.0,0.0,,NMS,0
+LAD,"Lithia Motors, Inc.",Consumer Cyclical,Auto & Truck Dealerships,6525377024.0,21620296.0,0.1225,1679138.0,USD,1.0,4.0,-588.0,-0.002,NYQ,0
+NIO,NIO Inc.,Consumer Cyclical,Auto Manufacturers,6539790848.0,2357167022.0,0.060399998,115314881.0,CNY,0.0,0.0,0.0,,NYQ,2
+CHDN,Churchill Downs Incorporated,Consumer Cyclical,Gambling,6511407104.0,68548342.0,0.082399994,5318119.0,USD,0.0,0.0,0.0,,NMS,0
+GIL,Gildan Activewear Inc.,Consumer Cyclical,Apparel Manufacturing,6495073280.0,185203126.0,0.0629,10333169.0,USD,0.0,0.0,0.0,,NYQ,1
+GLBE,Global-E Online Ltd.,Consumer Cyclical,Internet Retail,6387799552.0,167967391.0,0.045100003,5283880.0,USD,3.0,59.0,-1175768.0,-0.023,NMS,0
+FTDR,"Frontdoor, Inc.",Consumer Cyclical,Personal Services,6306006016.0,67588489.0,0.0758,3559271.0,USD,5.0,3.0,-15061.0,-0.029000001,NMS,0
+URBN,"Urban Outfitters, Inc.",Consumer Cyclical,Apparel Retail,6228414976.0,85661049.0,0.1272,7285656.0,USD,12.0,5.0,97856.0,0.003,NMS,1
+CZR,"Caesars Entertainment, Inc.",Consumer Cyclical,Resorts & Casinos,5988871680.0,203807108.0,0.1354,23635103.0,USD,0.0,0.0,0.0,,NMS,0
+AN,"AutoNation, Inc.",Consumer Cyclical,Auto & Truck Dealerships,5967331328.0,31983552.0,0.13859999,2900296.0,USD,7.0,1.0,11991.0,0.025,NYQ,8
+WH,"Wyndham Hotels & Resorts, Inc.",Consumer Cyclical,Lodging,5970575872.0,72900802.0,0.123100005,7779547.0,USD,15.0,4.0,21206.0,0.012,NYQ,0
+VIPS,Vipshop Holdings Limited,Consumer Cyclical,Internet Retail,5853360128.0,386198210.0,0.028099999,7326247.0,CNY,0.0,0.0,0.0,,NYQ,1
+ACI,"Albertsons Companies, Inc.",Consumer Defensive,Grocery Stores,5704599552.0,470482423.0,0.1732,54192050.0,USD,0.0,0.0,0.0,,NYQ,0
+ATAT,Atour Lifestyle Holdings Limited,Consumer Cyclical,Lodging,5630386688.0,111482890.0,0.0279,2546033.0,CNY,1.0,2.0,-11858.0,-0.001,NMS,0
+BIRK,Birkenstock Holding plc,Consumer Cyclical,Footwear & Accessories,5609337344.0,165126204.0,0.1371,6671014.0,EUR,0.0,0.0,0.0,,NYQ,3
+OLLI,"Ollie's Bargain Outlet Holdings, Inc.",Consumer Defensive,Discount Stores,5593924096.0,59402403.0,0.1354,7004949.0,USD,0.0,0.0,0.0,,NGM,0
+JMKE,Jersey Mike's Subs Inc.,Consumer Cyclical,Restaurants,5572974592.0,233405414.0,,10515482.0,USD,11.0,5.0,-52952177.0,-0.998,NYQ,0
+CAKE,The Cheesecake Factory Incorporated,Consumer Cyclical,Restaurants,5542675456.0,49855413.0,0.3745,9812145.0,USD,8.0,10.0,-122866.0,-0.032,NMS,0
+CHH,"Choice Hotels International, Inc.",Consumer Cyclical,Lodging,5526180864.0,44508546.0,0.2606,5178171.0,USD,12.0,6.0,-4738.0,0.0,NYQ,0
+HRB,"H&R Block, Inc.",Consumer Cyclical,Personal Services,5507571200.0,121553093.0,0.1658,14748080.0,USD,0.0,0.0,0.0,,NYQ,0
+TAL,TAL Education Group,Consumer Defensive,Education & Training Services,5494315520.0,407225695.0,0.0793,17009303.0,USD,2.0,1.0,414930.0,0.98300004,NYQ,0
+INGR,Ingredion Incorporated,Consumer Defensive,Packaged Foods,5490957824.0,62287538.0,0.0832,4614546.0,USD,2.0,1.0,12514.0,0.022,NYQ,0
+CVCO,"Cavco Industries, Inc.",Consumer Cyclical,Residential Construction,5432928768.0,7630411.0,0.0542,337018.0,USD,9.0,6.0,9116.0,0.081,NMS,0
+BYD,Boyd Gaming Corporation,Consumer Cyclical,Resorts & Casinos,5415167488.0,70666413.0,0.080699995,4330989.0,USD,3.0,4.0,-81820.0,-0.004,NYQ,0
+SGHC,Super Group (SGHC) Limited,Consumer Cyclical,Gambling,5388154368.0,508076788.0,0.2317,37892661.0,USD,0.0,0.0,0.0,,NYQ,3
+PSMT,"PriceSmart, Inc.",Consumer Defensive,Discount Stores,5326150144.0,30928227.0,0.0887,1657580.0,USD,13.0,10.0,195799.0,0.096,NMS,0
+REYN,Reynolds Consumer Products Inc.,Consumer Cyclical,Packaging & Containers,5301498368.0,210879018.0,0.16549999,9051654.0,USD,2.0,1.0,15113.0,0.0,NMS,0
+SKY,"Champion Homes, Inc.",Consumer Cyclical,Residential Construction,5289925120.0,53762138.0,0.051599998,2315129.0,USD,7.0,4.0,2726.0,0.0069999998,NYQ,0
+FND,"Floor & Decor Holdings, Inc.",Consumer Cyclical,Home Improvement Retail,5228387840.0,104234211.0,0.1541,15847016.0,USD,3.0,2.0,16969.0,0.012,NYQ,0
+TNL,Travel + Leisure Co.,Consumer Cyclical,Travel Services,5175877632.0,60254685.0,0.1267,6125499.0,USD,8.0,10.0,-192285.0,-0.065,NYQ,0
+ALH,Alliance Laundry Holdings Inc.,Consumer Cyclical,"Furnishings, Fixtures & Appliances",5117524480.0,196450076.0,0.085,3464647.0,USD,14.0,14.0,-25423772.0,-0.65,NYQ,0
+BROS,Dutch Bros Inc.,Consumer Cyclical,Restaurants,5068996096.0,137950644.0,0.366,15103005.0,USD,16.0,13.0,-9583733.0,-0.698,NYQ,0
+LEA,Lear Corporation,Consumer Cyclical,Auto Parts,5040887296.0,48192039.0,0.1065,3589038.0,USD,2.0,6.0,-70900.0,-0.231,NYQ,0
+MMYT,MakeMyTrip Limited,Consumer Cyclical,Travel Services,4971000320.0,88762972.0,0.1384,8013507.0,USD,0.0,0.0,0.0,,NMS,2
+LKQ,LKQ Corporation,Consumer Cyclical,Auto Parts,4938168320.0,252398077.0,0.09,17280223.0,USD,0.0,0.0,0.0,,NMS,0
+VVV,Valvoline Inc.,Consumer Cyclical,Auto & Truck Dealerships,4899459072.0,127590073.0,0.1319,15036318.0,USD,29.0,3.0,66401.0,0.18100001,NYQ,0
+MTN,"Vail Resorts, Inc.",Consumer Cyclical,Resorts & Casinos,4834013184.0,35717551.0,0.22569999,5572154.0,USD,0.0,0.0,0.0,,NYQ,4
+BC,Brunswick Corporation,Consumer Cyclical,Recreational Vehicles,4787018752.0,64229421.0,0.0,466.0,USD,21.0,3.0,105139.0,0.24,NYQ,0
+SON,Sonoco Products Company,Consumer Cyclical,Packaging & Containers,4732687360.0,98875737.0,0.1301,10032093.0,USD,4.0,1.0,23636.0,0.023,NYQ,0
+GOLF,Acushnet Holdings Corp.,Consumer Cyclical,Leisure,4723683328.0,57204768.0,0.11399999,2269261.0,USD,19.0,1.0,18584.0,0.001,NYQ,0
+RRR,"Red Rock Resorts, Inc.",Consumer Cyclical,Resorts & Casinos,4584036352.0,59636493.0,0.13260001,4005608.0,USD,7.0,3.0,564637.0,0.111999996,NMS,1
+SFM,"Sprouts Farmers Market, Inc.",Consumer Defensive,Grocery Stores,4591340544.0,92232635.0,0.1319,9356290.0,USD,6.0,8.0,-12533.0,-0.023,NMS,0
+LAUR,"Laureate Education, Inc.",Consumer Defensive,Education & Training Services,4582780928.0,135745894.0,0.0367,3676140.0,USD,1.0,1.0,-520644.0,-0.040999997,NMS,3
+KTB,"Kontoor Brands, Inc.",Consumer Cyclical,Apparel Manufacturing,4539348992.0,54611990.0,0.1855,7469690.0,USD,6.0,6.0,88020.0,0.084,NYQ,0
+PVH,PVH Corp.,Consumer Cyclical,Apparel Manufacturing,4530273792.0,46137833.0,0.0975,3178290.0,USD,0.0,0.0,0.0,,NYQ,0
+ATMU,Atmus Filtration Technologies Inc.,Consumer Cyclical,Auto Parts,4536897536.0,81204533.0,0.0519,3758879.0,USD,2.0,5.0,-33040.0,-0.071,NYQ,0
+AKO-B,Embotelladora Andina S.A.,Consumer Defensive,Beverages - Non-Alcoholic,4450459136.0,78880217.0,0.00029999999,11253.0,CLP,0.0,0.0,0.0,,NYQ,0
+IPAR,"Interparfums, Inc.",Consumer Defensive,Household & Personal Products,4446869504.0,32027581.0,0.1016,1832692.0,USD,1.0,1.0,0.0,0.0,NMS,0
+SLGN,Silgan Holdings Inc.,Consumer Cyclical,Packaging & Containers,4421207040.0,105682020.0,0.1073,9521008.0,USD,0.0,0.0,0.0,,NYQ,0
+CHEF,"The Chefs' Warehouse, Inc.",Consumer Defensive,Food Distribution,4420393984.0,43462895.0,0.0719,2420012.0,USD,1.0,3.0,-115933.0,-0.027,NMS,0
+DOO,BRP Inc.,Consumer Cyclical,Recreational Vehicles,4385704448.0,36331098.0,,1313159.0,CAD,0.0,0.0,0.0,,NMS,0
+PLNT,"Planet Fitness, Inc.",Consumer Cyclical,Leisure,4278001408.0,74252489.0,0.144,8169622.0,USD,16.0,1.0,114565.0,0.45900002,NYQ,0
+WING,Wingstop Inc.,Consumer Cyclical,Restaurants,4254916608.0,27053133.0,0.1487,4005254.0,USD,10.0,2.0,7652.0,0.04,NMS,0
+ASO,"Academy Sports and Outdoors, Inc.",Consumer Cyclical,Specialty Retail,4223695872.0,61578891.0,0.19530001,7824288.0,USD,16.0,3.0,-28127.0,-0.027999999,NMS,0
+BOOT,"Boot Barn Holdings, Inc.",Consumer Cyclical,Apparel Retail,4212046592.0,29904482.0,0.077,1955061.0,USD,0.0,0.0,0.0,,NYQ,0
+OPLN,"OPENLANE, Inc.",Consumer Cyclical,Auto & Truck Dealerships,4193040384.0,121414234.0,0.0198,1816319.0,USD,11.0,6.0,8439728.0,6.6809998,NYQ,4
+MBLY,Mobileye Global Inc.,Consumer Cyclical,Auto Parts,4170348032.0,252403844.0,0.2157,38369307.0,USD,0.0,0.0,0.0,,NMS,1
+MTH,Meritage Homes Corporation,Consumer Cyclical,Residential Construction,4114711296.0,64423225.0,0.0868,3786933.0,USD,0.0,0.0,0.0,,NYQ,0
+GNTX,Gentex Corporation,Consumer Cyclical,Auto Parts,4076757760.0,205326516.0,0.092700005,18966783.0,USD,0.0,0.0,0.0,,NMS,1
+SIG,Signet Jewelers Limited,Consumer Cyclical,Luxury Goods,4071781888.0,38317243.0,0.1506,4095892.0,USD,0.0,0.0,0.0,,NYQ,2
+DORM,"Dorman Products, Inc.",Consumer Cyclical,Auto Parts,3997916160.0,29494032.0,0.071,1385626.0,USD,11.0,2.0,30043.0,0.008,NMS,2
+GTX,Garrett Motion Inc.,Consumer Cyclical,Auto Parts,3972713728.0,184605654.0,0.056199998,10264238.0,USD,13.0,6.0,-209978.0,-0.096999995,NMS,17
+MAT,"Mattel, Inc.",Consumer Cyclical,Leisure,3942755072.0,285500000.0,0.1499,27686579.0,USD,3.0,1.0,529969.0,0.203,NMS,1
+THO,"THOR Industries, Inc.",Consumer Cyclical,Recreational Vehicles,3932036608.0,51778200.0,0.1297,4900675.0,USD,0.0,0.0,0.0,,NYQ,0
+COLM,Columbia Sportswear Company,Consumer Cyclical,Apparel Manufacturing,3927985920.0,50368480.0,0.1573,3800094.0,USD,14.0,7.0,20182.0,0.001,NMS,0
+VAC,Marriott Vacations Worldwide Corporation,Consumer Cyclical,Resorts & Casinos,3895709952.0,34418958.0,0.083000004,1861600.0,USD,15.0,2.0,-751236.0,-0.098000005,NYQ,3
+GEF,"Greif, Inc.",Consumer Cyclical,Packaging & Containers,3898240000.0,23597147.0,0.020399999,482705.0,USD,1.0,13.0,-105479.0,-0.055999998,NYQ,0
+COTY,Coty Inc.,Consumer Defensive,Household & Personal Products,3891129856.0,881343089.0,0.08140001,34667257.0,USD,0.0,0.0,0.0,,NYQ,1
+FIGS,"FIGS, Inc.",Consumer Cyclical,Apparel Manufacturing,3828495360.0,157487979.0,0.22209999,20373781.0,USD,9.0,2.0,4576408.0,0.97,NYQ,17
+CVSA,Covista Inc.,Consumer Defensive,Education & Training Services,3805230848.0,33255241.0,0.1455,3446618.0,USD,11.0,8.0,167112.0,0.216,NYQ,0
+PTRN,Pattern Group Inc.,Consumer Cyclical,Internet Retail,3790230272.0,154998197.0,0.1258,6449113.0,USD,1.0,2.0,-9103755.0,-0.095,NMS,1
+AEO,"American Eagle Outfitters, Inc.",Consumer Cyclical,Apparel Retail,3747777536.0,167573333.0,0.1361,18048891.0,USD,9.0,5.0,9318.0,0.001,NYQ,1
+ABG,"Asbury Automotive Group, Inc.",Consumer Cyclical,Auto & Truck Dealerships,3703669504.0,17954574.0,0.13859999,1446869.0,USD,1.0,1.0,1090.0,0.0069999998,NYQ,3
+PII,Polaris Inc.,Consumer Cyclical,Recreational Vehicles,3679410176.0,56925967.0,0.1361,4757485.0,USD,0.0,0.0,0.0,,NYQ,0
+ZGN,Ermenegildo Zegna N.V.,Consumer Cyclical,Apparel Manufacturing,3650173184.0,268889388.0,0.072,5568535.0,EUR,1.0,2.0,6463.0,0.0,NYQ,1
+BBWI,"Bath & Body Works, Inc.",Consumer Cyclical,Specialty Retail,3620192768.0,197824759.0,0.0795,15676761.0,USD,11.0,1.0,100293.0,0.102,NYQ,0
+POST,"Post Holdings, Inc.",Consumer Defensive,Packaged Foods,3571429888.0,43005958.0,0.126,4567121.0,USD,14.0,1.0,100442.0,0.015,NYQ,3
+HNI,HNI Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",3559099648.0,72273322.0,0.051599998,3677164.0,USD,8.0,4.0,108937.0,0.077,NYQ,2
+HGV,Hilton Grand Vacations Inc.,Consumer Cyclical,Resorts & Casinos,3523482368.0,75822729.0,0.2446,11480780.0,USD,4.0,2.0,-2801.0,-0.002,NYQ,5
+FIZZ,National Beverage Corp.,Consumer Defensive,Beverages - Non-Alcoholic,3488923136.0,93612102.0,0.1675,3975035.0,USD,0.0,0.0,0.0,,NMS,0
+GPK,Graphic Packaging Holding Company,Consumer Cyclical,Packaging & Containers,3470175488.0,296090044.0,0.084,21757946.0,USD,0.0,0.0,0.0,,NYQ,0
+HOG,"Harley-Davidson, Inc.",Consumer Cyclical,Recreational Vehicles,3413541376.0,100992350.0,0.252,18539595.0,USD,5.0,5.0,135178.0,0.118,NYQ,2
+SHAK,Shake Shack Inc.,Consumer Cyclical,Restaurants,3403975168.0,40421151.0,0.1047,3454391.0,USD,0.0,0.0,0.0,,NYQ,0
+LRN,"Stride, Inc.",Consumer Defensive,Education & Training Services,3321018368.0,42048853.0,0.2384,8031600.0,USD,0.0,0.0,0.0,,NYQ,1
+COCO,"The Vita Coco Company, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,3286593024.0,57063861.0,0.1681,7670881.0,USD,10.0,7.0,-345135.0,-0.065,NMS,0
+OSW,OneSpaWorld Holdings Limited,Consumer Cyclical,Leisure,3270427392.0,100104908.0,0.0627,5221195.0,USD,9.0,8.0,-568322.0,-0.146,NCM,0
+VGNT,Versigent PLC,Consumer Cyclical,Auto Parts,3233350144.0,70844658.0,,2743437.0,USD,0.0,0.0,0.0,,NYQ,0
+GPI,"Group 1 Automotive, Inc.",Consumer Cyclical,Auto & Truck Dealerships,3199130624.0,11947308.0,0.18190001,1494908.0,USD,8.0,1.0,818884.0,-1.517,NYQ,5
+MHO,"M/I Homes, Inc.",Consumer Cyclical,Residential Construction,3184723712.0,25031231.0,0.0636,1285220.0,USD,3.0,5.0,-9858.0,-0.018,NYQ,0
+KSS,Kohl's Corporation,Consumer Cyclical,Department Stores,3116718592.0,113376445.0,0.3416,32780950.0,USD,25.0,5.0,162338.0,0.036,NYQ,0
+MZTI,The Marzetti Company,Consumer Defensive,Packaged Foods,3081751296.0,27242000.0,0.2367,1792521.0,USD,9.0,2.0,8179.0,0.001,NMS,0
+CALM,"Cal-Maine Foods, Inc.",Consumer Defensive,Farm Products,3058844416.0,46710613.0,0.1577,6089453.0,USD,0.0,0.0,0.0,,NMS,4
+FRPT,"Freshpet, Inc.",Consumer Defensive,Packaged Foods,3039534336.0,48338646.0,0.2002,8411698.0,USD,6.0,5.0,237218.0,0.291,NGM,0
+MNSO,MINISO Group Holding Limited,Consumer Cyclical,Specialty Retail,2991709696.0,290739519.0,0.027999999,2638121.0,CNY,0.0,0.0,0.0,,NYQ,0
+CALY,Callaway Golf Company,Consumer Cyclical,Leisure,2928067840.0,175176059.0,0.044,5757602.0,USD,7.0,2.0,-69554.0,-0.003,NYQ,2
+KBH,KB Home,Consumer Cyclical,Residential Construction,2919041792.0,60762736.0,0.2152,7778534.0,USD,2.0,4.0,-26015.0,-0.01,NYQ,0
+RSI,"Rush Street Interactive, Inc.",Consumer Cyclical,Gambling,2883662080.0,114931862.0,0.099,10970892.0,USD,11.0,18.0,-155812.0,-0.049000002,NYQ,3
+PLBL,Polibeli Group Ltd,Consumer Cyclical,Department Stores,2883469312.0,319108190.0,0.0581,371307.0,USD,0.0,0.0,0.0,,NGM,0
+XXI,"Twenty One Capital, Inc.",Consumer Defensive,Education & Training Services,2879641344.0,346659785.0,,7475984.0,USD,0.0,0.0,0.0,,NYQ,0
+UNFI,"United Natural Foods, Inc.",Consumer Defensive,Food Distribution,2852524800.0,60053154.0,0.0762,3244422.0,USD,32.0,1.0,927564.0,3.707,NYQ,0
+LOPE,"Grand Canyon Education, Inc.",Consumer Defensive,Education & Training Services,2816871168.0,25510517.0,0.1019,2542505.0,USD,0.0,0.0,0.0,,NMS,0
+PATK,"Patrick Industries, Inc.",Consumer Cyclical,Recreational Vehicles,2746753792.0,32118264.0,0.2251,4992982.0,USD,0.0,0.0,0.0,,NMS,0
+SHOO,"Steven Madden, Ltd.",Consumer Cyclical,Footwear & Accessories,2734458624.0,73211741.0,0.1043,4643331.0,USD,0.0,0.0,0.0,,NMS,0
+AMBP,Ardagh Metal Packaging S.A.,Consumer Cyclical,Packaging & Containers,2726258176.0,597706314.0,0.0602,8622613.0,USD,0.0,0.0,0.0,,NYQ,2
+YETI,"YETI Holdings, Inc.",Consumer Cyclical,Leisure,2692149504.0,72731308.0,0.1698,9449601.0,USD,0.0,0.0,0.0,,NYQ,0
+TR,"Tootsie Roll Industries, Inc.",Consumer Defensive,Confectioners,2664433152.0,42735294.0,0.0845,2320950.0,USD,0.0,0.0,0.0,,NYQ,0
+LIND,"Lindblad Expeditions Holdings, Inc.",Consumer Cyclical,Travel Services,2655016960.0,65661356.0,0.1028,5096524.0,USD,13.0,11.0,-1586528.0,-0.094,NCM,2
+AAP,"Advance Auto Parts, Inc.",Consumer Cyclical,Auto Parts,2628608000.0,60400000.0,0.256,9540337.0,USD,0.0,0.0,0.0,,NYQ,0
+BOBS,"Bob's Discount Furniture, Inc.",Consumer Cyclical,Specialty Retail,2610217472.0,130772425.0,0.2214,6825385.0,USD,0.0,0.0,0.0,,NYQ,0
+LCII,LCI Industries,Consumer Cyclical,Recreational Vehicles,2530157824.0,24312075.0,0.0887,1506909.0,USD,0.0,0.0,0.0,,NYQ,0
+PTON,"Peloton Interactive, Inc.",Consumer Cyclical,Leisure,2515800320.0,430013953.0,0.1412,60127091.0,USD,25.0,15.0,1775234.0,0.74,NMS,0
+PENN,"PENN Entertainment, Inc.",Consumer Cyclical,Resorts & Casinos,2501148160.0,134154874.0,0.15010001,14754627.0,USD,0.0,0.0,0.0,,NMS,1
+PHIN,PHINIA Inc.,Consumer Cyclical,Auto Parts,2509985792.0,35959682.0,0.158,3655089.0,USD,37.0,8.0,-56923.0,-0.075,NYQ,0
+NWL,Newell Brands Inc.,Consumer Defensive,Household & Personal Products,2489969920.0,426000000.0,0.14770001,39635567.0,USD,10.0,2.0,155129.0,0.027,NMS,0
+GRBK,"Green Brick Partners, Inc.",Consumer Cyclical,Residential Construction,2430976512.0,42432826.0,0.0002,3706.0,USD,0.0,0.0,0.0,,NYQ,1
+MH,"McGraw Hill, Inc.",Consumer Defensive,Education & Training Services,2376253952.0,191324797.0,0.1033,2628351.0,USD,0.0,0.0,0.0,,NYQ,0
+BFAM,Bright Horizons Family Solutions Inc.,Consumer Cyclical,Personal Services,2371387904.0,47931035.0,0.0598,2835474.0,USD,8.0,5.0,2110.0,0.004,NYQ,0
+CENT,Central Garden & Pet Company,Consumer Defensive,Packaged Foods,2274800896.0,9650221.0,0.060700003,335203.0,USD,0.0,0.0,0.0,,NMS,0
+BKE,"The Buckle, Inc.",Consumer Cyclical,Apparel Retail,2224818176.0,51512344.0,0.1142,3578519.0,USD,2.0,4.0,-2250.0,0.0,NYQ,0
+CHA,Chagee Holdings Limited,Consumer Cyclical,Restaurants,2219531264.0,125489219.0,0.0574,1497689.0,CNY,0.0,0.0,0.0,,NMS,0
+WWW,"Wolverine World Wide, Inc.",Consumer Cyclical,Footwear & Accessories,2163809024.0,82086831.0,0.0879,4321870.0,USD,8.0,6.0,-70027.0,-0.059,NYQ,0
+SAM,"The Boston Beer Company, Inc.",Consumer Defensive,Beverages - Brewers,2148665856.0,8082058.0,0.2348,1487639.0,USD,0.0,0.0,0.0,,NYQ,0
+HSAI,Hesai Group,Consumer Cyclical,Auto Parts,2151702272.0,130231844.0,0.0679,8540468.0,CNY,0.0,0.0,0.0,,NMS,3
+DAO,"Youdao, Inc.",Consumer Defensive,Education & Training Services,2147296384.0,32646271.0,0.027,611475.0,CNY,6.0,5.0,-48677.0,-0.003,NYQ,0
+BGSI,Boyd Group Services Inc.,Consumer Cyclical,Auto & Truck Dealerships,2132896640.0,27669413.0,,365919.0,USD,0.0,0.0,0.0,,NYQ,0
+DAN,Dana Incorporated,Consumer Cyclical,Auto Parts,2133891072.0,97527017.0,0.0706,4433362.0,USD,0.0,0.0,0.0,,NYQ,2
+VC,Visteon Corporation,Consumer Cyclical,Auto Parts,2041122560.0,24707936.0,0.20459999,4284693.0,USD,8.0,2.0,6022.0,0.012,NMS,0
+RLX,RLX Technology Inc.,Consumer Defensive,Tobacco,2016720000.0,913539574.0,0.0208,9310035.0,CNY,0.0,0.0,0.0,,NYQ,0
+RH,RH,Consumer Cyclical,Specialty Retail,2009565568.0,18933159.0,0.47529998,4454366.0,USD,8.0,3.0,-115460.0,-0.033,NYQ,1
+QS,QuantumScape Corporation,Consumer Cyclical,Auto Parts,1975036672.0,590302892.0,0.2138,110624692.0,USD,15.0,8.0,15812942.0,0.231,NMS,1
+UAA,"Under Armour, Inc.",Consumer Cyclical,Apparel Manufacturing,1947988992.0,188839506.0,0.4154,59425469.0,USD,0.0,0.0,0.0,,NYQ,2
+SAH,"Sonic Automotive, Inc.",Consumer Cyclical,Auto & Truck Dealerships,1922891264.0,19586727.0,0.2752,2660853.0,USD,3.0,3.0,-54541.0,-0.004,NYQ,1
+AIN,Albany International Corp.,Consumer Cyclical,Textile Manufacturing,1912334336.0,28385546.0,0.0369,769241.0,USD,0.0,0.0,0.0,,NYQ,0
+BRBR,"BellRing Brands, Inc.",Consumer Defensive,Packaged Foods,1902941312.0,116387850.0,0.1369,13908607.0,USD,0.0,0.0,0.0,,NYQ,0
+HLF,Herbalife Ltd.,Consumer Defensive,Packaged Foods,1898089088.0,104895787.0,0.0883,7934211.0,USD,0.0,0.0,0.0,,NYQ,0
+ENHA,Enhanced Group Inc.,Consumer Defensive,Packaged Foods,1870348032.0,13807527.0,0.0317,258631.0,USD,0.0,0.0,0.0,,NYQ,8
+MCRI,"Monarch Casino & Resort, Inc.",Consumer Cyclical,Resorts & Casinos,1861301760.0,17635985.0,0.044499997,511043.0,USD,0.0,0.0,0.0,,NMS,0
+CCU,Compañía Cervecerías Unidas S.A.,Consumer Defensive,Beverages - Brewers,1838433536.0,184751436.0,0.0347,2186723.0,CLP,0.0,0.0,0.0,,NYQ,0
+CPRI,Capri Holdings Limited,Consumer Cyclical,Luxury Goods,1842208512.0,103349705.0,0.099300005,9987301.0,USD,11.0,2.0,569972.0,0.24,NYQ,0
+DRVN,Driven Brands Holdings Inc.,Consumer Cyclical,Auto & Truck Dealerships,1827976320.0,164979816.0,0.18540001,11090970.0,USD,0.0,0.0,0.0,,NMS,0
+SPB,"Spectrum Brands Holdings, Inc.",Consumer Defensive,Household & Personal Products,1825999616.0,23017767.0,0.21360001,4182766.0,USD,8.0,4.0,-77813.0,-0.075,NYQ,0
+TILE,"Interface, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",1820136448.0,57800460.0,0.0756,3141875.0,USD,2.0,13.0,-53323.0,-0.039,NMS,0
+ARHS,"Arhaus, Inc.",Consumer Cyclical,Specialty Retail,1807386368.0,55084654.0,0.1313,7012181.0,USD,4.0,2.0,446798.0,0.072,NMS,0
+WHR,Whirlpool Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",1784094336.0,65736711.0,0.0008,49843.0,USD,0.0,0.0,0.0,,NYQ,1
+PRKS,United Parks & Resorts Inc.,Consumer Cyclical,Leisure,1787954176.0,45437213.0,0.21370001,3752023.0,USD,22.0,3.0,69214.0,0.063,NYQ,5
+WMK,"Weis Markets, Inc.",Consumer Defensive,Grocery Stores,1772455296.0,24744597.0,0.2755,2960129.0,USD,0.0,0.0,0.0,,NYQ,4
+JJSF,J&J Snack Foods Corp.,Consumer Defensive,Packaged Foods,1739387264.0,18650946.0,0.1252,854107.0,USD,0.0,0.0,0.0,,NMS,0
+WEN,The Wendy's Company,Consumer Cyclical,Restaurants,1724054784.0,191242899.0,0.3084,42127139.0,USD,0.0,0.0,0.0,,NMS,3
+PRDO,Perdoceo Education Corporation,Consumer Defensive,Education & Training Services,1708800256.0,61980422.0,0.0876,4578579.0,USD,2.0,3.0,-46199.0,-0.058000002,NMS,0
+CBRL,"Cracker Barrel Old Country Store, Inc.",Consumer Cyclical,Restaurants,1703646336.0,22352430.0,0.2864,5418246.0,USD,24.0,1.0,161687.0,0.739,NMS,3
+SBH,"Sally Beauty Holdings, Inc.",Consumer Cyclical,Specialty Retail,1648562944.0,90729935.0,0.2941,18194274.0,USD,7.0,5.0,756821.0,0.813,NYQ,0
+THRM,Gentherm Incorporated,Consumer Cyclical,Auto Parts,1623177088.0,52504512.0,0.066199996,3127732.0,USD,3.0,2.0,22052.0,0.036,NMS,0
+NOMD,Nomad Foods Limited,Consumer Defensive,Packaged Foods,1598928512.0,139827578.0,0.0167,1893712.0,EUR,0.0,0.0,0.0,,NYQ,3
+BRSL,Brightstar Lottery PLC,Consumer Cyclical,Gambling,1551883904.0,180451619.0,0.050300002,8905461.0,USD,0.0,0.0,0.0,,NYQ,1
+REAL,"The RealReal, Inc.",Consumer Cyclical,Luxury Goods,1552053632.0,124713031.0,0.18010001,19740803.0,USD,9.0,15.0,-634627.0,-0.068,NMS,2
+SG,"Sweetgreen, Inc.",Consumer Cyclical,Restaurants,1546769664.0,107317974.0,0.2177,20400021.0,USD,7.0,10.0,103609.0,0.027,NYQ,0
+ARCO,Arcos Dorados Holdings Inc.,Consumer Cyclical,Restaurants,1541000320.0,130663057.0,0.0695,7524725.0,USD,0.0,0.0,0.0,,NYQ,0
+LUXE,LuxExperience B.V.,Consumer Cyclical,Luxury Goods,1535300992.0,139699831.0,0.1433,2883742.0,EUR,9.0,9.0,0.0,0.0,NYQ,1
+MLCO,Melco Resorts & Entertainment Limited,Consumer Cyclical,Resorts & Casinos,1526509824.0,357915552.0,0.052600004,6111165.0,USD,0.0,0.0,0.0,,NMS,3
+SVV,"Savers Value Village, Inc.",Consumer Cyclical,Specialty Retail,1506976896.0,153616403.0,0.2526,9035699.0,USD,11.0,10.0,-23001189.0,-0.98,NYQ,0
+ANDE,"The Andersons, Inc.",Consumer Defensive,Food Distribution,1449172096.0,33662537.0,0.066,1514201.0,USD,12.0,2.0,9218.0,0.0069999998,NMS,0
+RVLV,"Revolve Group, Inc.",Consumer Cyclical,Internet Retail,1413736960.0,41071709.0,0.1165,4063643.0,USD,0.0,0.0,0.0,,NYQ,0
+PRSU,"Pursuit Attractions and Hospitality, Inc.",Consumer Cyclical,Travel Services,1403780736.0,27268469.0,0.0877,1507850.0,USD,0.0,0.0,0.0,,NYQ,1
+MBC,"MasterBrand, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",1386358272.0,203546943.0,0.1191,21664216.0,USD,23.0,4.0,887555.0,0.379,NYQ,0
+BJRI,"BJ's Restaurants, Inc.",Consumer Cyclical,Restaurants,1393269120.0,21899859.0,0.16290002,3009820.0,USD,25.0,12.0,26555.0,0.025999999,NMS,11
+CRI,"Carter's, Inc.",Consumer Cyclical,Apparel Retail,1368079872.0,36692500.0,0.20969999,6344418.0,USD,0.0,0.0,0.0,,NYQ,0
+TRS,TriMas Corporation,Consumer Cyclical,Packaging & Containers,1365179136.0,35285062.0,0.17909999,3676157.0,USD,3.0,1.0,-13671.0,-0.002,NMS,4
+GIII,"G-III Apparel Group, Ltd.",Consumer Cyclical,Apparel Manufacturing,1340748416.0,42876508.0,0.2486,6836032.0,USD,0.0,0.0,0.0,,NMS,0
+MLKN,"MillerKnoll, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",1341595904.0,68799795.0,0.057800002,3227475.0,USD,0.0,0.0,0.0,,NMS,0
+IMKTA,"Ingles Markets, Incorporated",Consumer Defensive,Grocery Stores,1329986176.0,14567261.0,0.118,1212815.0,USD,0.0,0.0,0.0,,NMS,0
+EPC,Edgewell Personal Care Company,Consumer Defensive,Household & Personal Products,1324134528.0,46088915.0,0.100200005,4477378.0,USD,0.0,0.0,0.0,,NYQ,0
+EYE,"National Vision Holdings, Inc.",Consumer Cyclical,Specialty Retail,1278739328.0,78067119.0,0.277,15154495.0,USD,0.0,0.0,0.0,,NMS,0
+BH,Biglari Holdings Inc.,Consumer Cyclical,Restaurants,1262290432.0,2208995.0,0.1399,110857.0,USD,0.0,0.0,0.0,,NYQ,7
+FUN,Six Flags Entertainment Corporation,Consumer Cyclical,Leisure,1255341568.0,102309821.0,0.2877,24394749.0,USD,0.0,0.0,0.0,,NYQ,2
+DOLE,Dole plc,Consumer Defensive,Farm Products,1213837952.0,93696488.0,0.0612,4307235.0,USD,3.0,1.0,1640558.0,0.19299999,NYQ,5
+SENEB,Seneca Foods Corporation,Consumer Defensive,Packaged Foods,1205416448.0,9151055.0,0.0007,4620.0,USD,0.0,0.0,0.0,,NMS,0
+AGRO,Adecoagro S.A.,Consumer Defensive,Farm Products,1196101632.0,144282466.0,0.0346,1135144.0,USD,0.0,0.0,0.0,,NYQ,11
+HZO,"MarineMax, Inc.",Consumer Cyclical,Specialty Retail,1189466112.0,22451229.0,0.0919,1729155.0,USD,0.0,0.0,0.0,,NYQ,3
+DMC,Del Monte Corporation,Consumer Defensive,Farm Products,1158889600.0,47147664.0,0.0916,2065629.0,USD,3.0,1.0,16702.0,0.002,NYQ,0
+HEPS,D-Market Elektronik Hizmetler ve Ticaret A.S.,Consumer Cyclical,Internet Retail,1146648576.0,388653700.0,0.0107,884698.0,TRY,0.0,0.0,0.0,,NMS,11
+DCH,Dauch Corporation,Consumer Cyclical,Auto Parts,1141825408.0,237632773.0,0.0908,21128352.0,USD,0.0,0.0,0.0,,NYQ,0
+ADNT,Adient plc,Consumer Cyclical,Auto Parts,1134950016.0,74790776.0,0.1118,6858530.0,USD,10.0,3.0,1231565.0,3.089,NYQ,0
+REF,Reformation Inc.,Consumer Cyclical,Apparel Retail,1140230784.0,59079320.0,,3630121.0,USD,8.0,4.0,-2797460.0,-0.185,NYQ,0
+LCID,"Lucid Group, Inc.",Consumer Cyclical,Auto Manufacturers,1125357952.0,396252830.0,0.6138,102703987.0,USD,10.0,5.0,1231476.0,0.021,NMS,3
+LZB,La-Z-Boy Incorporated,Consumer Cyclical,"Furnishings, Fixtures & Appliances",1116242560.0,38947751.0,0.0683,2202709.0,USD,20.0,9.0,253593.0,0.29700002,NYQ,0
+SMPL,The Simply Good Foods Company,Consumer Defensive,Packaged Foods,1105318528.0,86861967.0,0.1525,8215820.0,USD,0.0,0.0,0.0,,NCM,0
+STRA,"Strategic Education, Inc.",Consumer Defensive,Education & Training Services,1098045184.0,21882127.0,0.0971,1447367.0,USD,2.0,1.0,1140.0,0.001,NMS,0
+XPEL,"XPEL, Inc.",Consumer Cyclical,Auto Parts,1086917504.0,27516898.0,0.16350001,2811429.0,USD,0.0,0.0,0.0,,NCM,0
+UTI,"Universal Technical Institute, Inc.",Consumer Defensive,Education & Training Services,1081042432.0,55099000.0,0.1417,7047538.0,USD,7.0,4.0,-3084945.0,-0.692,NYQ,7
+ACEL,"Accel Entertainment, Inc.",Consumer Cyclical,Gambling,1077724672.0,80247548.0,0.035,1833356.0,USD,10.0,7.0,491586.0,0.044,NYQ,0
+MYE,"Myers Industries, Inc.",Consumer Cyclical,Packaging & Containers,1068865344.0,37636104.0,0.048299998,1539218.0,USD,0.0,0.0,0.0,,NYQ,2
+GO,Grocery Outlet Holding Corp.,Consumer Defensive,Grocery Stores,1067511680.0,99165036.0,0.2901,18617064.0,USD,16.0,1.0,257445.0,0.044,NMS,0
+ANDG,Andersen Group Inc.,Consumer Cyclical,Personal Services,1052774656.0,19729661.0,0.20899999,2341481.0,USD,0.0,0.0,0.0,,NYQ,0
+LQDT,"Liquidity Services, Inc.",Consumer Cyclical,Internet Retail,1044894144.0,31387628.0,0.0574,1175303.0,USD,18.0,13.0,53601.0,0.0069999998,NMS,0
+AFYA,Afya Limited,Consumer Defensive,Education & Training Services,1044097600.0,49833785.0,0.20879999,1017739.0,BRL,2.0,4.0,-61406.0,-0.001,NMS,3
+DFH,"Dream Finders Homes, Inc.",Consumer Cyclical,Residential Construction,1027573632.0,32808965.0,0.53180003,7668615.0,USD,6.0,5.0,64658.0,0.004,NYQ,0
+FLO,"Flowers Foods, Inc.",Consumer Defensive,Packaged Foods,1022232576.0,212081435.0,0.2491,49020413.0,USD,9.0,1.0,84940.0,0.005,NYQ,0
+AIIR,AIR Global PLC,Consumer Defensive,Tobacco,1003816640.0,155389572.0,0.00059999997,34771.0,USD,0.0,0.0,0.0,,NCM,0
+SMP,"Standard Motor Products, Inc.",Consumer Cyclical,Auto Parts,989742272.0,22341811.0,0.048,862751.0,USD,7.0,9.0,-4164.0,-0.004,NYQ,1
+GT,The Goodyear Tire & Rubber Company,Consumer Cyclical,Auto Parts,973279424.0,287952468.0,0.2289,51496761.0,USD,0.0,0.0,0.0,,NMS,0
+AVO,"Mission Produce, Inc.",Consumer Defensive,Food Distribution,955694528.0,87678404.0,0.102,5909201.0,USD,12.0,6.0,3171533.0,0.103999995,NMS,8
+COUR,"Coursera, Inc.",Consumer Defensive,Education & Training Services,953674496.0,253300000.0,0.0912,20975068.0,USD,10.0,2.0,10942629.0,-5.065,NYQ,1
+BLMN,"Bloomin' Brands, Inc.",Consumer Cyclical,Restaurants,954852928.0,85752395.0,0.1266,9265423.0,USD,12.0,2.0,154319.0,0.146,NMS,1
+LGIH,"LGI Homes, Inc.",Consumer Cyclical,Residential Construction,947103616.0,23270358.0,0.2101,3079361.0,USD,0.0,0.0,0.0,,NMS,0
+TPB,"Turning Point Brands, Inc.",Consumer Defensive,Tobacco,935039168.0,19881761.0,0.1698,3240600.0,USD,0.0,0.0,0.0,,NYQ,0
+TRIP,"Tripadvisor, Inc.",Consumer Cyclical,Travel Services,928115584.0,116378127.0,0.347,34573245.0,USD,28.0,3.0,360546.0,0.283,NMS,9
+WGO,"Winnebago Industries, Inc.",Consumer Cyclical,Recreational Vehicles,916935680.0,28476262.0,0.1354,3164300.0,USD,4.0,3.0,1620.0,0.002,NYQ,0
+PLOW,"Douglas Dynamics, Inc.",Consumer Cyclical,Auto Parts,891927872.0,23077046.0,0.0402,630705.0,USD,0.0,0.0,0.0,,NYQ,0
+RERE,ATRenew Inc.,Consumer Cyclical,Internet Retail,891500736.0,132812930.0,0.0111,1374444.0,CNY,2.0,1.0,25238.0,0.001,NYQ,0
+HELE,Helen of Troy Limited,Consumer Defensive,Household & Personal Products,865472256.0,23390635.0,0.051799998,1201767.0,USD,0.0,0.0,0.0,,NMS,0
+WINA,Winmark Corporation,Consumer Cyclical,Specialty Retail,861147200.0,3559195.0,0.13149999,331346.0,USD,2.0,1.0,3700.0,0.006,NGM,0
+UVV,Universal Corporation,Consumer Defensive,Tobacco,827327360.0,24927007.0,0.109799996,2268791.0,USD,16.0,2.0,97605.0,0.21200001,NYQ,0
+FWRG,"First Watch Restaurant Group, Inc.",Consumer Cyclical,Restaurants,812321152.0,61726533.0,0.1078,5933089.0,USD,4.0,3.0,26595.0,0.024,NMS,0
+CYD,China Yuchai International Limited,Consumer Cyclical,Auto Manufacturers,781131520.0,37518322.0,0.0225,262922.0,CNY,3.0,3.0,0.0,0.0,NYQ,1
+APEI,"American Public Education, Inc.",Consumer Defensive,Education & Training Services,779555328.0,18203277.0,0.16,2611679.0,USD,6.0,6.0,-2499.0,-0.003,NMS,5
+GOOS,Canada Goose Holdings Inc.,Consumer Cyclical,Apparel Manufacturing,744455296.0,43230772.0,0.1177,4396144.0,CAD,0.0,0.0,0.0,,NYQ,0
+FOXF,Fox Factory Holding Corp.,Consumer Cyclical,Auto Parts,741442624.0,42031897.0,0.1491,4501831.0,USD,0.0,0.0,0.0,,NMS,0
+LINC,Lincoln Educational Services Corporation,Consumer Defensive,Education & Training Services,739680512.0,30781545.0,0.0941,2475916.0,USD,1.0,6.0,-165524.0,-0.067,NMS,4
+WEST,Westrock Coffee Company,Consumer Defensive,Packaged Foods,728541568.0,100074389.0,0.1523,5469499.0,USD,0.0,0.0,0.0,,NGM,0
+OI,"O-I Glass, Inc.",Consumer Cyclical,Packaging & Containers,733537600.0,153942839.0,0.1626,17902624.0,USD,0.0,0.0,0.0,,NYQ,0
+JBSS,"John B. Sanfilippo & Son, Inc.",Consumer Defensive,Packaged Foods,725112768.0,9096055.0,0.088199995,659948.0,USD,0.0,0.0,0.0,,NMS,0
+LEGH,Legacy Housing Corporation,Consumer Cyclical,Residential Construction,690659456.0,23783038.0,0.0493,740305.0,USD,5.0,1.0,-12913.0,-0.001,NMS,0
+PXED,"Phoenix Education Partners, Inc.",Consumer Defensive,Education & Training Services,687687104.0,36676644.0,0.1807,976017.0,USD,13.0,2.0,402445.0,0.66,NYQ,0
+WOOF,"Petco Health and Wellness Company, Inc.",Consumer Cyclical,Specialty Retail,670249984.0,248628576.0,0.18030001,16988366.0,USD,5.0,2.0,-146690.0,-0.015,NMS,0
+KRT,Karat Packaging Inc.,Consumer Cyclical,Packaging & Containers,672742208.0,20004228.0,0.0716,605172.0,USD,2.0,3.0,-7638.0,-0.001,NMS,0
+YSWY,"Yesway, Inc.",Consumer Defensive,Grocery Stores,660822016.0,31185561.0,0.1129,1818278.0,USD,1.0,1.0,-1611316.0,-0.996,NMS,0
+CNNE,"Cannae Holdings, Inc.",Consumer Cyclical,Restaurants,652745216.0,39227478.0,0.1069,3042329.0,USD,0.0,0.0,0.0,,NYQ,13
+TRON,Tron Inc.,Consumer Cyclical,Leisure,645227584.0,474432064.0,0.0458,11555719.0,USD,3.0,1.0,570309000.0,-2.631,NCM,3
+PZZA,"Papa John's International, Inc.",Consumer Cyclical,Restaurants,634488768.0,32943342.0,0.2647,6436559.0,USD,0.0,0.0,0.0,,NMS,0
+MOV,"Movado Group, Inc.",Consumer Cyclical,Luxury Goods,626368960.0,15958932.0,0.0695,1066474.0,USD,0.0,0.0,0.0,,NYQ,0
+ODD,Oddity Tech Ltd.,Consumer Defensive,Household & Personal Products,624757056.0,34577554.0,0.1731,3531730.0,USD,10.0,6.0,109803.0,0.034,NGM,0
+NGVC,"Natural Grocers by Vitamin Cottage, Inc.",Consumer Defensive,Grocery Stores,601964544.0,23046115.0,0.09729999,930792.0,USD,2.0,1.0,3000.0,0.0,NYQ,0
+BWMX,"Betterware de México, S.A.P.I. de C.V.",Consumer Cyclical,Specialty Retail,577280768.0,37243920.0,0.0053,76917.0,MXN,0.0,0.0,0.0,,NYQ,1
+FOSL,"Fossil Group, Inc.",Consumer Cyclical,Footwear & Accessories,564278784.0,59806971.0,0.09,5183117.0,USD,7.0,1.0,49243.0,0.019,NMS,0
+HDL,Super Hi International Holding Ltd.,Consumer Cyclical,Restaurants,558947712.0,58836600.0,0.0,118.0,USD,0.0,0.0,0.0,,NGM,1
+MLR,"Miller Industries, Inc.",Consumer Cyclical,Auto Parts,539302272.0,11303758.0,0.0494,467516.0,USD,0.0,0.0,0.0,,NYQ,0
+MCFT,"MasterCraft Boat Holdings, Inc.",Consumer Cyclical,Recreational Vehicles,536276224.0,24167471.0,0.077800006,1190094.0,USD,0.0,0.0,0.0,,NGM,5
+MAMA,"Mama's Creations, Inc.",Consumer Defensive,Packaged Foods,535595232.0,47147469.0,0.103999995,4861671.0,USD,5.0,2.0,-46541.0,-0.055999998,NCM,0
+DNUT,"Krispy Kreme, Inc.",Consumer Defensive,Grocery Stores,527440000.0,173500000.0,0.17459999,16954136.0,USD,0.0,0.0,0.0,,NMS,4
+LUCK,Lucky Strike Entertainment Corporation,Consumer Cyclical,Leisure,526222976.0,80807758.0,0.2194,2205633.0,USD,7.0,1.0,58282.0,0.006,NYQ,1
+WEYS,"Weyco Group, Inc.",Consumer Cyclical,Footwear & Accessories,517026720.0,9661613.0,0.0187,117113.0,USD,42.0,14.0,117282.0,0.038,NMS,0
+HOV,"Hovnanian Enterprises, Inc.",Consumer Cyclical,Residential Construction,513476480.0,5071686.0,0.0928,423699.0,USD,14.0,2.0,82087.0,0.161,NYQ,0
+HNST,"The Honest Company, Inc.",Consumer Defensive,Household & Personal Products,512152768.0,109084717.0,0.12979999,12973673.0,USD,4.0,18.0,174748.0,0.011,NMS,0
+OFRM,"Once Upon A Farm, PBC",Consumer Defensive,Packaged Foods,512065344.0,42252755.0,0.2131,4393668.0,USD,6.0,6.0,68951.0,0.008,NYQ,0
+CSV,"Carriage Services, Inc.",Consumer Cyclical,Personal Services,510923456.0,15877049.0,0.08140001,1080665.0,USD,0.0,0.0,0.0,,NYQ,0
+CWH,"Camping World Holdings, Inc.",Consumer Cyclical,Auto & Truck Dealerships,497659776.0,63890128.0,0.1907,11649479.0,USD,0.0,0.0,0.0,,NYQ,0
+GOTU,Gaotu Techedu Inc.,Consumer Defensive,Education & Training Services,494502080.0,123297780.0,0.0189,2024438.0,CNY,0.0,0.0,0.0,,NYQ,0
+QVCG,"QVC Group, Inc.",Consumer Cyclical,Specialty Retail,492988992.0,49999897.0,,470716.0,USD,11.0,4.0,1050038.0,-1.358,NMS,4
+EVGO,"EVgo, Inc.",Consumer Cyclical,Specialty Retail,488143552.0,142131320.0,0.2481,33313903.0,USD,4.0,1.0,222150.0,0.029000001,NMS,2
+VLGEA,"Village Super Market, Inc.",Consumer Defensive,Grocery Stores,481427744.0,10681283.0,0.045500003,253716.0,USD,0.0,0.0,0.0,,NMS,0
+JOUT,Johnson Outdoors Inc.,Consumer Cyclical,Leisure,478292128.0,9273554.0,0.1277,407539.0,USD,1.0,2.0,-3852.0,-0.004,NMS,0
+PSNYW,Polestar Automotive Holding UK PLC,Consumer Cyclical,Auto Manufacturers,476395936.0,164280129.0,,14303.0,USD,0.0,0.0,0.0,,NGM,11
+MAGN,Magnera Corporation,Consumer Defensive,Household & Personal Products,476448480.0,35850147.0,0.050300002,1781476.0,USD,0.0,0.0,0.0,,NYQ,0
+OTLY,Oatly Group AB (publ),Consumer Defensive,Packaged Foods,473103936.0,31912576.0,0.051599998,739031.0,USD,13.0,4.0,309335.0,0.063,NMS,1
+AGCC,Agencia Comercial Spirits Ltd,Consumer Defensive,Beverages - Wineries & Distilleries,471507264.0,42786500.0,0.0011,29348.0,USD,0.0,0.0,0.0,,NCM,0
+BALY,Bally's Corporation,Consumer Cyclical,Resorts & Casinos,457398208.0,50485451.0,0.1015,1197249.0,USD,0.0,0.0,0.0,,NYQ,3
+LOCO,"El Pollo Loco Holdings, Inc.",Consumer Cyclical,Restaurants,460225408.0,30218346.0,0.0765,1924079.0,USD,0.0,0.0,0.0,,NMS,6
+DIN,"Dine Brands Global, Inc.",Consumer Cyclical,Restaurants,456638144.0,12295050.0,0.20120001,2079132.0,USD,0.0,0.0,0.0,,NYQ,4
+PTLO,Portillo's Inc.,Consumer Cyclical,Restaurants,450062912.0,72766838.0,0.136,9242232.0,USD,0.0,0.0,0.0,,NMS,5
+BNED,"Barnes & Noble Education, Inc.",Consumer Cyclical,Specialty Retail,438511968.0,34664980.0,0.0583,1346497.0,USD,10.0,7.0,62569.0,0.025999999,NYQ,2
+HVT-A,"Haverty Furniture Companies, Inc.",Consumer Cyclical,Home Improvement Retail,419283936.0,1209976.0,0.00029999999,109.0,USD,0.0,0.0,0.0,,NYQ,1
+MBUU,"Malibu Boats, Inc.",Consumer Cyclical,Recreational Vehicles,414291808.0,19653313.0,0.058000002,1127055.0,USD,0.0,0.0,0.0,,NGM,0
+JMIA,Jumia Technologies AG,Consumer Cyclical,Internet Retail,418916992.0,133625841.0,0.040599998,5388752.0,USD,0.0,0.0,0.0,,NYQ,5
+HBB,Hamilton Beach Brands Holding Company,Consumer Cyclical,"Furnishings, Fixtures & Appliances",409624672.0,9856278.0,0.0679,532039.0,USD,28.0,1.0,32602.0,0.009,NYQ,4
+RCKY,"Rocky Brands, Inc.",Consumer Cyclical,Footwear & Accessories,394198016.0,7530767.0,0.0201,141608.0,USD,26.0,9.0,5781.0,0.012,NMS,0
+OXM,"Oxford Industries, Inc.",Consumer Cyclical,Apparel Manufacturing,384342496.0,14978274.0,0.48529997,4720515.0,USD,0.0,0.0,0.0,,NYQ,0
+ARKO,Arko Corp.,Consumer Cyclical,Specialty Retail,380835520.0,112175416.0,0.1166,7694390.0,USD,0.0,0.0,0.0,,NCM,0
+CAL,"Caleres, Inc.",Consumer Cyclical,Apparel Retail,377898496.0,34504977.0,0.1107,3705285.0,USD,0.0,0.0,0.0,,NYQ,0
+ETD,Ethan Allen Interiors Inc.,Consumer Cyclical,"Furnishings, Fixtures & Appliances",378066240.0,25204416.0,0.116000004,2655208.0,USD,11.0,1.0,22476.0,0.006,NYQ,3
+JAKK,"JAKKS Pacific, Inc.",Consumer Cyclical,Leisure,370226816.0,11519192.0,0.0432,476372.0,USD,7.0,1.0,69544.0,0.03,NMS,0
+CDRO,"Codere Online Luxembourg, S.A.",Consumer Cyclical,Gambling,370579808.0,45469915.0,0.021,313884.0,EUR,0.0,0.0,0.0,,NCM,0
+VITL,"Vital Farms, Inc.",Consumer Defensive,Farm Products,360447808.0,42936010.0,0.2337,6965438.0,USD,11.0,2.0,-17948.0,-0.002,NGM,0
+SLDP,"Solid Power, Inc.",Consumer Cyclical,Auto Parts,358840192.0,229188332.0,0.1368,30986687.0,USD,0.0,0.0,0.0,,NMS,3
+CASK,"Sempreon, Inc.",Consumer Defensive,Beverages - Wineries & Distilleries,357209632.0,21421868.0,0.0958,1403924.0,USD,2.0,1.0,-54844.0,-0.008,NMS,6
+AFRI,Forafric Global PLC,Consumer Defensive,Farm Products,355248288.0,26963815.0,0.0233,177982.0,USD,0.0,0.0,0.0,,NCM,0
+LVWR,"LiveWire Group, Inc.",Consumer Cyclical,Recreational Vehicles,347272320.0,205413649.0,0.1269,3062870.0,USD,1.0,6.0,-276101.0,-0.001,NYQ,0
+CVEO,Civeo Corporation,Consumer Cyclical,Lodging,352176768.0,10336859.0,0.22559999,1617584.0,USD,2.0,2.0,-441583.0,-0.379,NYQ,10
+DDL,Dingdong (Cayman) Limited,Consumer Defensive,Grocery Stores,344384960.0,182294586.0,0.0139999995,2224276.0,CNY,0.0,0.0,0.0,,NYQ,0
+ATER,"Aterian, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",340447136.0,261882422.0,0.0021,539591.0,USD,0.0,0.0,0.0,,NCM,4
+ECX,ECARX Holdings Inc.,Consumer Cyclical,Auto Parts,340231872.0,347029953.0,0.0481,9030880.0,USD,0.0,0.0,0.0,,NGM,1
+CTRN,"Citi Trends, Inc.",Consumer Cyclical,Apparel Retail,339790752.0,8339447.0,0.24340001,1207627.0,USD,12.0,5.0,-1497718.0,-0.65699995,NMS,4
+BBW,"Build-A-Bear Workshop, Inc.",Consumer Cyclical,Specialty Retail,338412128.0,12319335.0,0.25129998,2654821.0,USD,8.0,2.0,19858.0,0.03,NYQ,0
+FNKO,"Funko, Inc.",Consumer Cyclical,Leisure,332749888.0,56350530.0,0.2016,8662973.0,USD,11.0,5.0,314129.0,0.479,NMS,8
+SFIX,"Stitch Fix, Inc.",Consumer Cyclical,Apparel Retail,331947840.0,111316701.0,0.1735,15253232.0,USD,16.0,11.0,1691012.0,0.255,NMS,0
+CPS,Cooper-Standard Holdings Inc.,Consumer Cyclical,Auto Parts,331704384.0,17771463.0,0.052399997,879151.0,USD,0.0,0.0,0.0,,NYQ,0
+SNDL,SNDL Inc.,Consumer Defensive,Beverages - Wineries & Distilleries,327859264.0,243761544.0,0.008,1949769.0,CAD,0.0,0.0,0.0,,NCM,0
+ZKH,ZKH Group Limited,Consumer Cyclical,Internet Retail,323863936.0,127632792.0,0.0005,51814.0,CNY,0.0,0.0,0.0,,NYQ,0
+ELA,Envela Corporation,Consumer Cyclical,Luxury Goods,316708544.0,25896041.0,0.0747,499060.0,USD,0.0,0.0,0.0,,ASE,0
+BGS,"B&G Foods, Inc.",Consumer Defensive,Packaged Foods,318250336.0,81140774.0,0.1683,12944407.0,USD,12.0,1.0,444140.0,0.124,NYQ,0
+HLLY,Holley Inc.,Consumer Cyclical,Auto Parts,309591840.0,121647086.0,0.0423,3178704.0,USD,0.0,0.0,0.0,,NYQ,3
+GCO,Genesco Inc.,Consumer Cyclical,Apparel Retail,307075904.0,10820152.0,0.115,1131948.0,USD,0.0,0.0,0.0,,NYQ,4
+ESCA,"Escalade, Incorporated",Consumer Cyclical,Leisure,303413600.0,13757134.0,0.030199999,281192.0,USD,2.0,6.0,-57601.0,-0.01,NGM,1
+JILL,"J.Jill, Inc.",Consumer Cyclical,Apparel Retail,303204736.0,14862977.0,0.105900005,727044.0,USD,0.0,0.0,0.0,,NYQ,0
+LND,BrasilAgro - Companhia Brasileira de Propriedades Agrícolas,Consumer Defensive,Farm Products,302830976.0,99615457.0,0.0011999999,73809.0,BRL,0.0,0.0,0.0,,NYQ,0
+COOT,Australian Oilseeds Holdings Limited,Consumer Defensive,Packaged Foods,299581280.0,999312500.0,0.0002,234450.0,AUD,0.0,0.0,0.0,,NCM,0
+KRUS,"Kura Sushi USA, Inc.",Consumer Cyclical,Restaurants,298373696.0,11153665.0,0.2139,1444523.0,USD,0.0,0.0,0.0,,NGM,0
+SHOE,Shoe Station Group Inc.,Consumer Cyclical,Apparel Retail,294672576.0,27183815.0,0.5215,9345794.0,USD,0.0,0.0,0.0,,NMS,0
+LWAY,"Lifeway Foods, Inc.",Consumer Defensive,Packaged Foods,294838400.0,15108297.0,0.1349,821546.0,USD,11.0,12.0,-598406.0,-0.103999995,NGM,15
+VFF,"Village Farms International, Inc.",Consumer Defensive,Farm Products,291120064.0,122319352.0,0.0438,4819919.0,USD,0.0,0.0,0.0,,NCM,0
+JXG,JX Luxventure Group Inc.,Consumer Cyclical,Apparel Manufacturing,291428864.0,21829877.0,0.0005,7028.0,USD,0.0,0.0,0.0,,NCM,7
+ALCO,"Alico, Inc.",Consumer Defensive,Farm Products,284465280.0,7421478.0,0.0307,174083.0,USD,0.0,0.0,0.0,,NMS,0
+JACK,Jack in the Box Inc.,Consumer Cyclical,Restaurants,286730976.0,19179330.0,0.286,5401227.0,USD,3.0,5.0,-20172.0,-0.011,NMS,7
+FLXS,"Flexsteel Industries, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",280933184.0,4161973.0,0.069,254113.0,USD,18.0,14.0,64754.0,0.19399999,NMS,1
+PACK,Ranpak Holdings Corp.,Consumer Cyclical,Packaging & Containers,274087680.0,85786446.0,0.038,1823912.0,USD,0.0,0.0,0.0,,NYQ,1
+LE,"Lands' End, Inc.",Consumer Cyclical,Apparel Retail,271953920.0,29544154.0,0.16059999,1905008.0,USD,0.0,0.0,0.0,,NCM,5
+BRCB,"Black Rock Coffee Bar, Inc.",Consumer Cyclical,Restaurants,269493216.0,22994301.0,0.0887,1830646.0,USD,0.0,0.0,0.0,,NGM,8
+ACU,Acme United Corporation,Consumer Defensive,Household & Personal Products,264450208.0,3967745.0,0.0277,74333.0,USD,10.0,9.0,119005.0,0.36,ASE,0
+DBI,Designer Brands Inc.,Consumer Cyclical,Footwear & Accessories,260218128.0,43390683.0,0.3774,5596212.0,USD,9.0,3.0,111621.0,0.012999999,NYQ,3
+CHPT,"ChargePoint Holdings, Inc.",Consumer Cyclical,Specialty Retail,255615104.0,26850324.0,0.2225,5882723.0,USD,14.0,8.0,429564.0,0.889,NYQ,0
+STRT,Strattec Security Corporation,Consumer Cyclical,Auto Parts,253097040.0,4029566.0,0.0929,290415.0,USD,0.0,0.0,0.0,,NGM,3
+YSG,Yatsen Holding Limited,Consumer Defensive,Household & Personal Products,242668176.0,61544250.0,0.0049,149588.0,CNY,0.0,0.0,0.0,,NYQ,0
+USNA,"USANA Health Sciences, Inc.",Consumer Defensive,Packaged Foods,241185776.0,18488751.0,0.0709,775922.0,USD,9.0,3.0,114.0,0.0,NYQ,1
+CURV,Torrid Holdings Inc.,Consumer Cyclical,Apparel Retail,237332256.0,99719435.0,0.1523,3912164.0,USD,3.0,2.0,216155.0,0.040999997,NYQ,0
+AOUT,"American Outdoor Brands, Inc.",Consumer Cyclical,Leisure,225793712.0,12621225.0,0.0168,175819.0,USD,0.0,0.0,0.0,,NMS,2
+MNRO,"Monro, Inc.",Consumer Cyclical,Auto Parts,224927344.0,31326927.0,0.42060003,7249016.0,USD,0.0,0.0,0.0,,NMS,8
+SGC,"Superior Group of Companies, Inc.",Consumer Cyclical,Apparel Manufacturing,221222464.0,15896186.0,0.0417,391062.0,USD,0.0,0.0,0.0,,NGM,0
+ZUMZ,Zumiez Inc.,Consumer Cyclical,Apparel Retail,220914128.0,15330613.0,0.175,1999245.0,USD,7.0,3.0,28660.0,0.0069999998,NMS,0
+NEGG,"Newegg Commerce, Inc.",Consumer Cyclical,Internet Retail,220573504.0,21007000.0,0.1538,165929.0,USD,10.0,33.0,-263275.0,-0.012999999,NCM,39
+MSC,Studio City International Holdings Limited,Consumer Cyclical,Resorts & Casinos,219550512.0,192588175.0,0.0011999999,19555.0,USD,0.0,0.0,0.0,,NYQ,0
+TDUP,ThredUp Inc.,Consumer Cyclical,Internet Retail,214835040.0,112783815.0,0.1376,14724073.0,USD,13.0,7.0,504190.0,0.069,NMS,0
+BXBL,Boxabl Inc.,Consumer Cyclical,Residential Construction,213313440.0,9905436.0,,433529.0,USD,0.0,0.0,0.0,,NGM,2
+ORBS,Eightco Holdings Inc.,Consumer Cyclical,Packaging & Containers,214150400.0,382890063.0,0.1696,47426533.0,USD,0.0,0.0,0.0,,NCM,4
+RICK,"RCI Hospitality Holdings, Inc.",Consumer Cyclical,Restaurants,205825344.0,7651500.0,0.0912,629857.0,USD,0.0,0.0,0.0,,NGM,0
+XPOF,"Xponential Fitness, Inc.",Consumer Cyclical,Leisure,202787008.0,42513000.0,0.4586,10096363.0,USD,0.0,0.0,0.0,,NYQ,8
+NUS,"Nu Skin Enterprises, Inc.",Consumer Defensive,Household & Personal Products,202013936.0,48678057.0,0.0925,4407324.0,USD,9.0,2.0,172136.0,0.116000004,NYQ,0
+PRE,Prenetics Global Limited,Consumer Defensive,Packaged Foods,197679296.0,17933272.0,0.0374,637696.0,USD,0.0,0.0,0.0,,NGM,0
+LMNR,Limoneira Company,Consumer Defensive,Farm Products,198364160.0,18132007.0,0.1078,1431567.0,USD,2.0,5.0,27221.0,0.016,NMS,0
+SUJA,"Suja Life, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,193704432.0,23788700.0,0.0388,1079419.0,USD,0.0,0.0,0.0,,NMS,4
+LOVE,The Lovesac Company,Consumer Cyclical,"Furnishings, Fixtures & Appliances",187071936.0,14423433.0,0.2236,3074523.0,USD,25.0,1.0,183913.0,0.299,NGM,2
+RDNW,"RideNow Group, Inc.",Consumer Cyclical,Auto & Truck Dealerships,178786784.0,38986418.0,0.1153,1243010.0,USD,0.0,0.0,0.0,,NCM,6
+NATR,"Nature's Sunshine Products, Inc.",Consumer Defensive,Packaged Foods,177793248.0,17328776.0,0.0677,849658.0,USD,6.0,3.0,678875.0,-8.743,NCM,2
+BRCC,BRC Inc.,Consumer Defensive,Packaged Foods,177974288.0,12055408.0,0.093100004,784654.0,USD,92.0,11.0,10633411.0,-1.369,NYQ,2
+LCUT,"Lifetime Brands, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",171693904.0,22984460.0,0.1162,1523110.0,USD,7.0,6.0,49657.0,0.012999999,NMS,1
+SES,SES AI Corporation,Consumer Cyclical,Auto Parts,173027776.0,312949891.0,0.111099996,34261480.0,USD,0.0,0.0,0.0,,NYQ,1
+BZUN,Baozun Inc.,Consumer Cyclical,Internet Retail,168321712.0,53508492.0,0.0166,699665.0,CNY,0.0,0.0,0.0,,NMS,0
+BSET,"Bassett Furniture Industries, Incorporated",Consumer Cyclical,"Furnishings, Fixtures & Appliances",167922912.0,8651361.0,0.0058,41246.0,USD,0.0,0.0,0.0,,NMS,2
+CLAR,Clarus Corporation,Consumer Cyclical,Leisure,167319232.0,38288155.0,0.0249,537230.0,USD,0.0,0.0,0.0,,NMS,2
+UXIN,Uxin Limited,Consumer Cyclical,Auto & Truck Dealerships,169384800.0,219844228.0,0.0077,503514.0,CNY,0.0,0.0,0.0,,NMS,13
+PLBY,"Playboy, Inc.",Consumer Cyclical,Apparel Manufacturing,164200304.0,117285934.0,0.0368,2354525.0,USD,11.0,10.0,-3552501.0,-0.11,NGM,10
+VRA,"Vera Bradley, Inc.",Consumer Cyclical,Footwear & Accessories,161804064.0,28688664.0,0.0683,1372645.0,USD,0.0,0.0,0.0,,NMS,3
+DLTH,Duluth Holdings Inc.,Consumer Cyclical,Apparel Retail,157720752.0,34640801.0,0.0211,293628.0,USD,0.0,0.0,0.0,,NMS,4
+COOK,"Traeger, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",159291776.0,2802459.0,0.0748,63940.0,USD,6.0,1.0,5132.0,0.01,NYQ,1
+NAGE,"Niagen Bioscience, Inc.",Consumer Defensive,Packaged Foods,156017904.0,79196903.0,0.08979999,4617182.0,USD,0.0,0.0,0.0,,NCM,0
+VNCE,Vince Holding Corp.,Consumer Cyclical,Apparel Manufacturing,148864608.0,12944749.0,0.0577,346219.0,USD,0.0,0.0,0.0,,NCM,3
+HOFT,Hooker Furnishings Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",148193840.0,10692197.0,0.012200001,109279.0,USD,0.0,0.0,0.0,,NMS,6
+SLSN,"Solesence, Inc.",Consumer Defensive,Household & Personal Products,146239392.0,70647045.0,0.031600002,647558.0,USD,0.0,0.0,0.0,,NCM,2
+FC,Franklin Covey Co.,Consumer Defensive,Education & Training Services,146170896.0,11335471.0,0.083900005,797909.0,USD,4.0,1.0,6688.0,0.003,NYQ,0
+ONEW,OneWater Marine Inc.,Consumer Cyclical,Specialty Retail,146157488.0,16665619.0,0.0853,977193.0,USD,3.0,5.0,-60012.0,-0.012999999,NGM,0
+JEM,707 Cayman Holdings Limited,Consumer Cyclical,Apparel Retail,143211680.0,10662816.0,0.002,1198.0,HKD,0.0,0.0,0.0,,NCM,0
+ABLV,Able View Global Inc.,Consumer Cyclical,Specialty Retail,143298032.0,30349393.0,0.0318,174320.0,USD,0.0,0.0,0.0,,NCM,0
+NXH,"Neighborhood Intelligence, Inc.",Consumer Cyclical,Internet Retail,140635008.0,110017208.0,0.1758,19137298.0,USD,6.0,1.0,463543.0,0.09,NMS,3
+KLC,"KinderCare Learning Companies, Inc.",Consumer Defensive,Education & Training Services,136344736.0,118560651.0,0.1174,3789485.0,USD,0.0,0.0,0.0,,NYQ,0
+MPAA,"Motorcar Parts of America, Inc.",Consumer Cyclical,Auto Parts,135618464.0,18967617.0,0.1024,1043026.0,USD,11.0,1.0,127296.0,0.111,NMS,0
+MED,"Medifast, Inc.",Consumer Cyclical,Personal Services,133520200.0,11182597.0,0.123500004,1333061.0,USD,6.0,1.0,222877.0,0.97800004,NYQ,3
+CVGI,"Commercial Vehicle Group, Inc.",Consumer Cyclical,Auto Parts,132189864.0,40611325.0,0.0325,1161056.0,USD,0.0,0.0,0.0,,NMS,3
+LOT,Lotus Technology Inc.,Consumer Cyclical,Auto Manufacturers,129702224.0,646893910.0,0.0064999997,893954.0,USD,0.0,0.0,0.0,,NMS,3
+TLYS,"Tilly's, Inc.",Consumer Cyclical,Apparel Retail,126325400.0,23281157.0,0.045,546684.0,USD,6.0,2.0,-2185365.0,-0.641,NYQ,8
+RRGB,"Red Robin Gourmet Burgers, Inc.",Consumer Cyclical,Restaurants,124769872.0,18990848.0,0.123500004,1847088.0,USD,0.0,0.0,0.0,,NMS,3
+CAAS,"China Automotive Systems, Inc.",Consumer Cyclical,Auto Parts,124001592.0,30170702.0,0.0039,41942.0,USD,0.0,0.0,0.0,,NCM,0
+KXIN,Kaixin Holdings,Consumer Cyclical,Auto & Truck Dealerships,124063232.0,42133884.0,0.024400001,1030066.0,USD,0.0,0.0,0.0,,NCM,0
+SRI,"Stoneridge, Inc.",Consumer Cyclical,Auto Parts,119351704.0,28553040.0,0.040900003,1041509.0,USD,5.0,1.0,24264.0,0.022,NYQ,2
+BRLT,"Brilliant Earth Group, Inc.",Consumer Cyclical,Luxury Goods,116517864.0,17266337.0,0.0026,43211.0,USD,8.0,5.0,189566.0,0.204,NGM,0
+NIU,Niu Technologies,Consumer Cyclical,Auto Manufacturers,113732328.0,70825078.0,0.0099,395864.0,CNY,0.0,0.0,0.0,,NGM,8
+MVST,"Microvast Holdings, Inc.",Consumer Cyclical,Auto Parts,106676256.0,385112845.0,0.0793,19739960.0,USD,2.0,3.0,49958082.0,0.405,NCM,0
+WYHG,Wing Yip Food Holdings Group Limited,Consumer Defensive,Packaged Foods,106590504.0,35581166.0,0.0004,12879.0,KRW,0.0,0.0,0.0,,NCM,0
+LGCY,Legacy Education Inc.,Consumer Defensive,Education & Training Services,106112272.0,12846522.0,0.0076,89363.0,USD,0.0,0.0,0.0,,ASE,0
+FLWS,"1-800-FLOWERS.COM, Inc.",Consumer Cyclical,Specialty Retail,106424032.0,37139340.0,0.35369998,7450125.0,USD,0.0,0.0,0.0,,NMS,0
+UFI,"Unifi, Inc.",Consumer Cyclical,Textile Manufacturing,105584584.0,18588837.0,0.0114,179683.0,USD,0.0,0.0,0.0,,NYQ,0
+DSC,DSC Holdings Ltd.,Consumer Cyclical,Auto & Truck Dealerships,104651504.0,33507862.0,,17005.0,CNY,0.0,0.0,0.0,,NGM,0
+BYND,"Beyond Meat, Inc.",Consumer Defensive,Packaged Foods,98645784.0,18755734.0,0.3431,6361862.0,USD,208.0,95.0,52394626.0,-1.015,NMS,2
+KEQU,Kewaunee Scientific Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",98007488.0,2895347.0,0.015700001,40911.0,USD,0.0,0.0,0.0,,NGM,1
+SKIN,SkinHealth Systems Inc.,Consumer Defensive,Household & Personal Products,98006168.0,6542468.0,0.1368,327689.0,USD,77.0,1.0,34195953.0,-1.025,NCM,1
+GHG,GreenTree Hospitality Group Ltd.,Consumer Cyclical,Lodging,97749336.0,66134416.0,0.0004,3810.0,CNY,0.0,0.0,0.0,,NYQ,0
+LAKE,"Lakeland Industries, Inc.",Consumer Cyclical,Apparel Manufacturing,97029256.0,9931346.0,0.1461,1052886.0,USD,0.0,0.0,0.0,,NGM,1
+MWC,"Micware Co., Ltd.",Consumer Cyclical,Auto Parts,92100088.0,59419414.0,,125269.0,JPY,0.0,0.0,0.0,,NGM,0
+INSE,"Inspired Entertainment, Inc.",Consumer Cyclical,Gambling,95183728.0,26366684.0,0.064899996,1214996.0,USD,0.0,0.0,0.0,,NCM,1
+JRSH,"Jerash Holdings (US), Inc.",Consumer Cyclical,Apparel Manufacturing,94233552.0,12699940.0,0.005,37613.0,USD,0.0,0.0,0.0,,NCM,0
+VIRC,Virco Mfg. Corporation,Consumer Cyclical,"Furnishings, Fixtures & Appliances",93479424.0,15763815.0,0.0174,228208.0,USD,0.0,0.0,0.0,,NGM,0
+HERE,Here Group Limited,Consumer Cyclical,Leisure,86137296.0,35578414.0,0.0228,415384.0,CNY,0.0,0.0,0.0,,NGM,2
+VIOT,"Viomi Technology Co., Ltd",Consumer Cyclical,"Furnishings, Fixtures & Appliances",89030560.0,31723708.0,0.0077,227318.0,CNY,0.0,0.0,0.0,,NMS,0
+BMHL,Bluemount Holdings Limited,Consumer Cyclical,Luxury Goods,85364896.0,14014999.0,0.0017,5793.0,HKD,0.0,0.0,0.0,,NCM,0
+BDL,"Flanigan's Enterprises, Inc.",Consumer Cyclical,Restaurants,86389912.0,1858647.0,0.0161,11084.0,USD,0.0,0.0,0.0,,ASE,0
+EJH,E-Home Household Service Holdings Limited,Consumer Cyclical,Personal Services,88500240.0,75000210.0,0.0007,52177.0,USD,0.0,0.0,0.0,,NCM,2
+LANV,Lanvin Group Holdings Limited,Consumer Cyclical,Luxury Goods,83418208.0,116944667.0,0.0031,82560.0,EUR,0.0,0.0,0.0,,NYQ,1
+CPHC,Canterbury Park Holding Corporation,Consumer Cyclical,Resorts & Casinos,83163472.0,5197717.0,0.0061000003,6106.0,USD,0.0,0.0,0.0,,NGM,1
+AKA,a.k.a. Brands Holding Corp.,Consumer Cyclical,Apparel Retail,82623048.0,11060649.0,0.0104,10577.0,USD,0.0,0.0,0.0,,NYQ,0
+HTLM,HomesToLife Ltd.,Consumer Cyclical,Specialty Retail,82609384.0,97187500.0,0.0050999997,23879.0,USD,0.0,0.0,0.0,,NCM,1
+ISPR,Ispire Technology Inc.,Consumer Defensive,Tobacco,84338416.0,57766035.0,0.0294,594960.0,USD,0.0,0.0,0.0,,NCM,0
+HFFG,HF Foods Group Inc.,Consumer Defensive,Food Distribution,78344840.0,54030921.0,0.0066000004,312976.0,USD,0.0,0.0,0.0,,NCM,1
+VENU,Venu Holding Corporation,Consumer Cyclical,Restaurants,79784288.0,56279613.0,0.1159,5227516.0,USD,0.0,0.0,0.0,,ASE,0
+BUDA,"Buda Juice, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,73900960.0,12589602.0,0.00059999997,1949.0,USD,0.0,0.0,0.0,,ASE,0
+INTG,The InterGroup Corporation,Consumer Cyclical,Lodging,73167048.0,2148812.0,0.0805,48733.0,USD,0.0,0.0,0.0,,NCM,1
+BARK,"BARK, Inc.",Consumer Cyclical,Specialty Retail,72316312.0,8911437.0,0.102299996,550789.0,USD,0.0,0.0,0.0,,NYQ,4
+EMPD,Empery Digital Inc.,Consumer Cyclical,Recreational Vehicles,72842568.0,26780357.0,0.1441,1898436.0,USD,3.0,2.0,1067429.0,0.2,NMS,21
+MRDN,Meridian Holdings Inc.,Consumer Cyclical,Gambling,69384472.0,12684547.0,0.041500002,155926.0,USD,1.0,2.0,-48900.0,-0.005,NCM,5
+COE,51Talk Online Education Group,Consumer Defensive,Education & Training Services,67642368.0,4280532.0,0.003,7452.0,USD,0.0,0.0,0.0,,ASE,7
+SEV,Aptera Motors Corp.,,,66739048.0,33110940.0,,,,,,,,NCM,0
+FTLF,"FitLife Brands, Inc.",Consumer Defensive,Packaged Foods,66254012.0,9391072.0,0.0172,87554.0,USD,0.0,0.0,0.0,,NCM,0
+ZVIA,Zevia PBC,Consumer Defensive,Beverages - Non-Alcoholic,65186040.0,72180311.0,0.012999999,722702.0,USD,8.0,2.0,1169628.0,0.36400002,NYQ,5
+CLNN,Clene Inc.,Consumer Defensive,Packaged Foods,63576772.0,14400175.0,0.045500003,508071.0,USD,4.0,1.0,562393.0,0.313,NCM,0
+GRWG,GrowGeneration Corp.,Consumer Cyclical,Specialty Retail,63015424.0,58618995.0,0.027,1453625.0,USD,5.0,1.0,181689.0,0.037,NCM,0
+WNW,Meiwu Technology Company Limited,Consumer Cyclical,Internet Retail,60033476.0,26330471.0,0.0072000003,189900.0,USD,0.0,0.0,0.0,,NCM,0
+CHGG,"Chegg, Inc.",Consumer Defensive,Education & Training Services,59909276.0,111169557.0,0.0529,5721529.0,USD,8.0,2.0,636496.0,0.21200001,NYQ,1
+RENT,"Rent the Runway, Inc.",Consumer Cyclical,Apparel Retail,58315184.0,33774121.0,0.2941,1514654.0,USD,4.0,3.0,720017.0,0.027999999,NGM,13
+DIT,AMCON Distributing Company,Consumer Defensive,Food Distribution,57673656.0,998678.0,0.0037,1006.0,USD,0.0,0.0,0.0,,ASE,0
+LFVN,LifeVantage Corporation,Consumer Defensive,Packaged Foods,56689524.0,12682221.0,0.0847,772540.0,USD,9.0,3.0,384293.0,0.272,NCM,0
+SORA,AsiaStrategy,Consumer Cyclical,Luxury Goods,56441280.0,24864000.0,0.0046,47798.0,USD,0.0,0.0,0.0,,NCM,3
+PRTS,"CarParts.com, Inc.",Consumer Cyclical,Auto Parts,54124776.0,7710082.0,0.0619,448652.0,USD,0.0,0.0,0.0,,NCM,0
+JZXN,"Jiuzi Holdings, Inc.",Consumer Cyclical,Auto & Truck Dealerships,53058140.0,51512759.0,0.0042,216078.0,USD,0.0,0.0,0.0,,NCM,0
+SPWH,"Sportsman's Warehouse Holdings, Inc.",Consumer Cyclical,Specialty Retail,53232392.0,39141465.0,0.012,382385.0,USD,0.0,0.0,0.0,,NMS,0
+MB,MasterBeef Group,Consumer Cyclical,Restaurants,52456544.0,17155000.0,0.0082,38476.0,HKD,0.0,0.0,0.0,,NCM,0
+LITB,"LightInTheBox Holding Co., Ltd.",Consumer Cyclical,Internet Retail,51289112.0,19726582.0,0.0005,3823.0,USD,0.0,0.0,0.0,,NYQ,2
+YTRA,"Yatra Online, Inc.",Consumer Cyclical,Travel Services,49699028.0,62248088.0,0.0002,10104.0,INR,0.0,0.0,0.0,,NCM,2
+KBSX,FST Corp.,Consumer Cyclical,Leisure,49661244.0,45146583.0,0.0081,247355.0,USD,0.0,0.0,0.0,,NGM,0
+HOUR,"Hour Loop, Inc.",Consumer Cyclical,Internet Retail,46171816.0,35208030.0,0.0069999998,12070.0,USD,0.0,0.0,0.0,,NCM,0
+BRID,Bridgford Foods Corporation,Consumer Defensive,Packaged Foods,45339684.0,9076832.0,0.0042,7421.0,USD,0.0,0.0,0.0,,NGM,0
+NDLS,Noodles & Company,Consumer Cyclical,Restaurants,45087344.0,5983722.0,0.0328,191135.0,USD,0.0,0.0,0.0,,NMS,4
+SOWG,Sow Good Inc.,Consumer Defensive,Confectioners,44346172.0,21117226.0,0.0021,32062.0,USD,0.0,0.0,0.0,,NCM,0
+IH,iHuman Inc.,Consumer Defensive,Education & Training Services,44820620.0,22318406.0,0.0,677.0,CNY,0.0,0.0,0.0,,NYQ,0
+RGS,Regis Corporation,Consumer Cyclical,Personal Services,42821316.0,2518901.0,0.0202,39586.0,USD,0.0,0.0,0.0,,NGM,0
+GGR,Gogoro Inc.,Consumer Cyclical,Auto Manufacturers,42355252.0,20073579.0,0.0056,82233.0,USD,0.0,0.0,0.0,,NCM,5
+THCH,TH International Limited,Consumer Cyclical,Restaurants,42288220.0,32036529.0,0.0023999999,27043.0,CNY,0.0,0.0,0.0,,NCM,0
+STKS,"The ONE Group Hospitality, Inc.",Consumer Cyclical,Restaurants,42166640.0,31944424.0,0.050300002,1108111.0,USD,0.0,0.0,0.0,,NCM,4
+CULP,"Culp, Inc.",Consumer Cyclical,Textile Manufacturing,41899216.0,12735324.0,0.0033000002,32800.0,USD,0.0,0.0,0.0,,NCM,3
+NAAS,NaaS Technology Inc.,Consumer Cyclical,Specialty Retail,41782500.0,24164331.0,0.0023,43105.0,CNY,0.0,0.0,0.0,,NCM,5
+TOUR,Tuniu Corporation,Consumer Cyclical,Travel Services,40847728.0,10284640.0,0.33540002,80474.0,CNY,0.0,0.0,0.0,,NCM,4
+INVZ,Innoviz Technologies Ltd.,Consumer Cyclical,Auto Parts,40685860.0,299546196.0,0.0656,19251454.0,USD,0.0,0.0,0.0,,NCM,0
+WKHS,"Workhorse Group, Inc.",Consumer Cyclical,Auto Manufacturers,39827044.0,10928585.0,0.2283,981422.0,USD,13.0,1.0,1156561.0,0.175,NCM,3
+MAMO,Massimo Group,Consumer Cyclical,Recreational Vehicles,38580384.0,41640950.0,0.0013,11761.0,USD,0.0,0.0,0.0,,NCM,2
+MWYN,"Marwynn Holdings, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",38469740.0,24194804.0,0.0153,217960.0,USD,0.0,0.0,0.0,,NCM,0
+CZZL,Cizzle Brands Corporation,Consumer Defensive,Packaged Foods,37109516.0,12247365.0,,,CAD,0.0,0.0,0.0,,NCM,0
+CATO,The Cato Corporation,Consumer Cyclical,Apparel Retail,36628324.0,18197288.0,0.0235,384456.0,USD,0.0,0.0,0.0,,NYQ,0
+LXEH,"Lixiang Education Holding Co., Ltd.",Consumer Defensive,Education & Training Services,35530004.0,21871667.0,0.0011999999,25624.0,CNY,0.0,0.0,0.0,,NGM,0
+REED,"Reed's, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,36097696.0,29278688.0,0.0087,200180.0,USD,0.0,0.0,0.0,,ASE,7
+BRIA,BrilliA Inc,Consumer Cyclical,Apparel Retail,35250000.0,25000000.0,0.0011,8748.0,USD,0.0,0.0,0.0,,ASE,2
+UG,"United-Guardian, Inc.",Consumer Defensive,Household & Personal Products,34457392.0,4594319.0,0.0034999999,11400.0,USD,0.0,0.0,0.0,,NGM,0
+BOF,BranchOut Food Inc.,Consumer Defensive,Packaged Foods,33293292.0,19642060.0,0.0044,75003.0,USD,2.0,1.0,-1184245.0,-0.406,NCM,6
+SMJF,SMJ International Holdings Inc.,Consumer Cyclical,Textile Manufacturing,31844126.0,14937500.0,0.0021,24456.0,SGD,0.0,0.0,0.0,,ASE,0
+AACG,ATA Creativity Global,Consumer Defensive,Education & Training Services,32309808.0,68171341.0,0.0018000001,81384.0,CNY,0.0,0.0,0.0,,NCM,8
+GROV,"Grove Collaborative Holdings, Inc.",Consumer Defensive,Household & Personal Products,30410956.0,42971538.0,0.0888,1816078.0,USD,0.0,0.0,0.0,,NYQ,5
+PFAI,Pinnacle Food Group Limited,Consumer Defensive,Farm Products,30286898.0,4070100.0,0.0018000001,6438.0,USD,0.0,0.0,0.0,,NCM,0
+RAVE,"Rave Restaurant Group, Inc.",Consumer Cyclical,Restaurants,30501228.0,14252910.0,0.0095999995,66412.0,USD,0.0,0.0,0.0,,NCM,2
+NXB,NextBoat Inc.,Consumer Cyclical,Auto & Truck Dealerships,29668616.0,25142895.0,0.0043,41353.0,USD,0.0,0.0,0.0,,ASE,0
+KNDI,"Kandi Technologies Group, Inc.",Consumer Cyclical,Recreational Vehicles,29719494.0,10092537.0,0.0152,130782.0,USD,0.0,0.0,0.0,,NMS,0
+SYPR,"Sypris Solutions, Inc.",Consumer Cyclical,Auto Parts,29473832.0,23026433.0,0.0011999999,19431.0,USD,0.0,0.0,0.0,,NGM,0
+ESYN,EnerSyn Global Inc.,Consumer Cyclical,Restaurants,36087248.0,33726400.0,0.0016,8899.0,USD,0.0,0.0,0.0,,NCM,9
+ROLR,"High Roller Technologies, Inc.",Consumer Cyclical,Gambling,28548210.0,11043795.0,0.0094,66988.0,USD,0.0,0.0,0.0,,ASE,1
+AETR,Aetherion Technologies Inc.,Consumer Cyclical,Auto Parts,27938926.0,18995734.0,0.0208,393114.0,USD,0.0,0.0,0.0,,NMS,1
+TANH,Tantech Holdings Ltd,Consumer Defensive,Household & Personal Products,28042098.0,667647.0,0.1087,72577.0,USD,0.0,0.0,0.0,,NCM,0
+GENK,"GEN Restaurant Group, Inc.",Consumer Cyclical,Restaurants,29151980.0,9348201.0,0.0383,340223.0,USD,0.0,0.0,0.0,,NGM,2
+AHMA,Ambitions Enterprise Management Co. L.L.C,Consumer Cyclical,Travel Services,27507516.0,10965000.0,0.006,25140.0,USD,0.0,0.0,0.0,,NCM,0
+BHST,BioHarvest Sciences Inc.,Consumer Defensive,Packaged Foods,27428090.0,22667842.0,0.0042,81333.0,USD,0.0,0.0,0.0,,NGM,0
+MI,NFT Limited,Consumer Cyclical,Internet Retail,27109670.0,85492497.0,0.0223,1866108.0,USD,0.0,0.0,0.0,,ASE,0
+RYM,"RYTHM, Inc.",Consumer Defensive,Tobacco,27077190.0,2180128.0,0.0214,30063.0,USD,7.0,3.0,73514.0,0.079,NCM,12
+DXLG,"Destination XL Group, Inc.",Consumer Cyclical,Apparel Retail,26461204.0,55719527.0,0.0211,717980.0,USD,0.0,0.0,0.0,,NCM,2
+JVA,"Coffee Holding Co., Inc.",Consumer Defensive,Packaged Foods,26487904.0,5708599.0,0.0017,8729.0,USD,0.0,0.0,0.0,,NCM,0
+SDA,SunCar Technology Group Inc.,Consumer Cyclical,Auto & Truck Dealerships,25910378.0,55969794.0,0.0725,2545930.0,USD,0.0,0.0,0.0,,NCM,4
+CRWS,"Crown Crafts, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",25766156.0,10871796.0,0.0036000002,35123.0,USD,0.0,0.0,0.0,,NCM,0
+YQ,17 Education & Technology Group Inc.,Consumer Defensive,Education & Training Services,25184320.0,5686277.0,0.0031,11131.0,CNY,0.0,0.0,0.0,,NMS,2
+KMRK,K-TECH Solutions Company Limited,Consumer Cyclical,Leisure,25109002.0,16600000.0,0.0034999999,15975.0,USD,0.0,0.0,0.0,,NCM,6
+LSF,"Laird Superfood, Inc.",Consumer Defensive,Packaged Foods,23863994.0,11256602.0,0.0145000005,141414.0,USD,0.0,0.0,0.0,,ASE,2
+JBDI,JBDI Holdings Limited,Consumer Cyclical,Specialty Retail,23405778.0,9514544.0,0.0108,70464.0,USD,0.0,0.0,0.0,,NCM,7
+NOMA,Nomadar Corp.,Consumer Cyclical,Leisure,23092408.0,15754868.0,0.0017,11814.0,USD,0.0,0.0,0.0,,NCM,2
+RECT,Rectitude Holdings Ltd,Consumer Cyclical,Specialty Retail,23075850.0,16482750.0,0.0014,7435.0,SGD,0.0,0.0,0.0,,NCM,2
+BYAH,"Park Ha Biological Technology Co., Ltd.",Consumer Defensive,Household & Personal Products,22730128.0,19463216.0,0.0016,31767.0,USD,0.0,0.0,0.0,,NCM,0
+LIVE,Live Ventures Incorporated,Consumer Cyclical,Home Improvement Retail,21655176.0,3071656.0,0.0026,5688.0,USD,0.0,0.0,0.0,,NCM,0
+FEDU,Four Seasons Education (Cayman) Inc.,Consumer Defensive,Education & Training Services,20963532.0,2261438.0,0.0056,4018.0,CNY,0.0,0.0,0.0,,NYQ,0
+BRAG,Bragg Gaming Group Inc.,Consumer Cyclical,Gambling,20056310.0,31095054.0,,158636.0,EUR,0.0,0.0,0.0,,NMS,1
+AZI,Autozi Internet Technology (Global) Ltd.,Consumer Cyclical,Auto & Truck Dealerships,19407394.0,56288753.0,0.0044,248153.0,USD,0.0,0.0,0.0,,NCM,0
+YOUL,Youlife Group Inc.,Consumer Defensive,Education & Training Services,19067894.0,70117511.0,0.0054,202006.0,CNY,0.0,0.0,0.0,,NCM,1
+EFOI,"Energy Focus, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",18725514.0,6369222.0,0.0106,34841.0,USD,0.0,0.0,0.0,,NCM,1
+LOCL,Local Bounti Corporation,Consumer Defensive,Farm Products,17401488.0,23805046.0,0.02,35176.0,USD,5.0,2.0,77305.0,0.003,NYQ,8
+VHUB,"VenHub Global, Inc.",Consumer Defensive,Grocery Stores,18525578.0,97915322.0,0.013099999,473029.0,USD,0.0,0.0,0.0,,NGM,0
+TLF,"Tandy Leather Factory, Inc.",Consumer Cyclical,Specialty Retail,18034852.0,8192075.0,0.0047999998,3428.0,USD,0.0,0.0,0.0,,NCM,0
+STG,Sunlands Technology Group,Consumer Defensive,Education & Training Services,17747124.0,4359616.0,0.0036000002,11556.0,CNY,0.0,0.0,0.0,,NYQ,0
+CNTY,"Century Casinos, Inc.",Consumer Cyclical,Resorts & Casinos,17880180.0,28137692.0,0.0043,105337.0,USD,0.0,0.0,0.0,,NCM,0
+BRLS,Borealis Foods Inc.,Consumer Defensive,Packaged Foods,17170646.0,21463306.0,0.0098,35298.0,USD,0.0,0.0,0.0,,NCM,1
+SKIL,Skillsoft Corp.,Consumer Defensive,Education & Training Services,16471803.0,9100444.0,0.089899994,376833.0,USD,0.0,0.0,0.0,,NYQ,0
+FLL,"Full House Resorts, Inc.",Consumer Cyclical,Resorts & Casinos,16050282.0,36644480.0,0.0214,731118.0,USD,0.0,0.0,0.0,,NCM,0
+RYET,Ruanyun Edai Technology Inc.,Consumer Defensive,Education & Training Services,16272902.0,40180004.0,0.0019,43105.0,USD,0.0,0.0,0.0,,NCM,0
+SRXH,SRX Global Inc.,Consumer Defensive,Packaged Foods,16010260.0,20184391.0,0.0687,1375225.0,USD,60.0,1.0,7256429.0,-1.402,ASE,1
+LVLU,"Lulu's Fashion Lounge Holdings, Inc.",Consumer Cyclical,Apparel Retail,15780235.0,2895456.0,0.0032,2367.0,USD,0.0,0.0,0.0,,NCM,3
+JL,J-Long Group Limited,Consumer Cyclical,Apparel Manufacturing,15702691.0,1451701.0,0.0041,5881.0,USD,0.0,0.0,0.0,,NCM,0
+ARKR,Ark Restaurants Corp.,Consumer Cyclical,Restaurants,15687144.0,3606157.0,0.0041,7156.0,USD,0.0,0.0,0.0,,NGM,0
+EDTK,Skillful Craftsman Education Technology Limited,Consumer Defensive,Education & Training Services,15421878.0,16199451.0,0.0001,1085.0,USD,0.0,0.0,0.0,,NCM,0
+MOGU,MOGU Inc.,Consumer Cyclical,Internet Retail,15121236.0,7162861.0,0.0011999999,3431.0,CNY,0.0,0.0,0.0,,NYQ,0
+GTIM,Good Times Restaurants Inc.,Consumer Cyclical,Restaurants,14484969.0,10557896.0,0.0050999997,39936.0,USD,0.0,0.0,0.0,,NCM,0
+DSY,Big Tree Cloud Holdings Limited,Consumer Defensive,Household & Personal Products,13970507.0,1251873.0,0.0197,24710.0,USD,0.0,0.0,0.0,,NCM,1
+MGIH,Millennium Group International Holdings Limited,Consumer Cyclical,Packaging & Containers,13837500.0,11250000.0,0.0124,15446.0,USD,0.0,0.0,0.0,,NCM,0
+BRFH,"Barfresh Food Group, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,13680866.0,16526777.0,0.0053,54968.0,USD,0.0,0.0,0.0,,NCM,2
+NTRP,"NextTrip, Inc.",Consumer Cyclical,Travel Services,13743507.0,15229900.0,0.019299999,225524.0,USD,3.0,1.0,9310.0,0.001,NCM,3
+ATTT,Atlas Trinity Tech Limited,Consumer Defensive,Household & Personal Products,13512497.0,5874743.0,0.0029,13727.0,HKD,0.0,0.0,0.0,,NCM,5
+CCHH,CCH Holdings Ltd,Consumer Cyclical,Restaurants,13160182.0,17876727.0,0.0018000001,31663.0,USD,2.0,1.0,817487.0,-1.4289999,NCM,0
+GRSD,Grandstand Limited,Consumer Cyclical,Gambling,13021423.0,35606844.0,0.0465,1041887.0,USD,0.0,0.0,0.0,,NGM,0
+ASBP,"Aspire Biopharma Holdings, Inc.",Consumer Cyclical,Auto Parts,12845692.0,1573263.0,0.009,13989.0,USD,0.0,0.0,0.0,,NCM,0
+EPSM,Epsium Enterprise Limited,Consumer Defensive,Beverages - Wineries & Distilleries,12512281.0,2649034.0,0.020499999,53959.0,USD,0.0,0.0,0.0,,NCM,0
+AQB,"AquaBounty Technologies, Inc.",Consumer Defensive,Farm Products,11962757.0,13291953.0,0.0055,73008.0,USD,0.0,0.0,0.0,,NCM,1
+HAIN,"The Hain Celestial Group, Inc.",Consumer Defensive,Packaged Foods,10880130.0,91583582.0,0.0775,6992950.0,USD,0.0,0.0,0.0,,NCM,0
+DOGZ,Dogness (International) Corporation,Consumer Cyclical,Leisure,10977670.0,8551658.0,0.00059999997,3480.0,USD,0.0,0.0,0.0,,NCM,1
+GTEC,Greenland Technologies Holding Corporation,Consumer Cyclical,Auto Parts,10089459.0,20532482.0,0.0011999999,23766.0,USD,0.0,0.0,0.0,,NCM,2
+DDC,DDC Enterprise Limited,Consumer Defensive,Packaged Foods,10195501.0,8531800.0,0.007900001,48435.0,CNY,0.0,0.0,0.0,,ASE,0
+TULP,"Bloomia Holdings, Inc.",Consumer Defensive,Farm Products,10144543.0,4830965.0,0.0041,6767.0,USD,0.0,0.0,0.0,,NCM,3
+BTBD,"BT Brands, Inc.",Consumer Cyclical,Restaurants,9462628.0,6184724.0,0.0008,4214.0,USD,0.0,0.0,0.0,,NCM,0
+NWTG,"Newton Golf Company, Inc.",Consumer Cyclical,Leisure,9616836.0,10175469.0,0.015800001,154249.0,USD,0.0,0.0,0.0,,NCM,3
+GNS,Genius Group Limited,Consumer Defensive,Education & Training Services,9597376.0,19194751.0,0.0373,643279.0,USD,0.0,0.0,0.0,,ASE,0
+MMA,Mixed Martial Arts Group Limited,Consumer Cyclical,Leisure,9515788.0,38063153.0,0.010199999,336139.0,AUD,0.0,0.0,0.0,,ASE,0
+FGI,FGI Industries Ltd.,Consumer Cyclical,"Furnishings, Fixtures & Appliances",9868795.0,1931271.0,0.031600002,16513.0,USD,0.0,0.0,0.0,,NCM,0
+MYND,"Mynd.ai, Inc.",Consumer Defensive,Education & Training Services,8918972.0,45644686.0,0.0405,414223.0,USD,0.0,0.0,0.0,,ASE,0
+WVVI,"Willamette Valley Vineyards, Inc.",Consumer Defensive,Beverages - Wineries & Distilleries,8711188.0,4979529.0,0.001,4504.0,USD,0.0,0.0,0.0,,NCM,0
+INEO,INNEOVA Holdings Limited,Consumer Cyclical,Auto Parts,8251147.0,2554125.0,0.0004,637.0,USD,0.0,0.0,0.0,,NCM,2
+YHGJ,Yunhong Green CTI Ltd.,Consumer Cyclical,Packaging & Containers,8636597.0,2609244.0,0.012999999,13805.0,USD,0.0,0.0,0.0,,NCM,0
+REBN,"Reborn Coffee, Inc.",Consumer Cyclical,Restaurants,8236966.0,8620122.0,0.0145000005,90246.0,USD,0.0,0.0,0.0,,NCM,0
+TKLF,"Tokyo Lifestyle Co., Ltd.",Consumer Cyclical,Specialty Retail,7397667.0,5583145.0,0.0833,143075.0,USD,0.0,0.0,0.0,,NCM,3
+CENN,Cenntro Inc.,Consumer Cyclical,Auto Manufacturers,7022129.0,67585452.0,0.0423,1586236.0,USD,0.0,0.0,0.0,,NCM,0
+WAFU,Wah Fu Education & Technology Group Limited,Consumer Defensive,Education & Training Services,6240941.0,2922559.0,0.2762,31628.0,USD,0.0,0.0,0.0,,NCM,2
+WKSP,Worksport Ltd.,Consumer Cyclical,Auto Parts,6303246.0,20267672.0,0.026300002,521573.0,USD,0.0,0.0,0.0,,NCM,0
+AMBO,Ambow Education Holding Ltd.,Consumer Defensive,Education & Training Services,5926980.0,2620955.0,0.001,1929.0,USD,0.0,0.0,0.0,,ASE,0
+FRTT,Fort Technology Inc.,Consumer Defensive,Household & Personal Products,6070802.0,15192579.0,,26916.0,USD,0.0,0.0,0.0,,NCM,1
+RMCF,"Rocky Mountain Chocolate Factory, Inc.",Consumer Defensive,Confectioners,5810668.0,9601236.0,0.039300002,147676.0,USD,15.0,2.0,342794.0,0.113000005,NCM,4
+NAII,"Natural Alternatives International, Inc.",Consumer Defensive,Packaged Foods,5729028.0,6259181.0,0.0013,6714.0,USD,0.0,0.0,0.0,,NGM,0
+SPHL,Springview Holdings Ltd,Consumer Cyclical,Residential Construction,5564473.0,2261980.0,0.039100002,48311.0,SGD,0.0,0.0,0.0,,NCM,2
+BNKK,"Bonk, Inc.",Consumer Defensive,Beverages - Non-Alcoholic,5342110.0,8583083.0,0.0327,205723.0,USD,0.0,0.0,0.0,,NCM,3
+YJ,Yunji Inc.,Consumer Cyclical,Internet Retail,5470304.0,2550640.0,0.0376,75605.0,CNY,0.0,0.0,0.0,,NCM,0
+CLIK,Click Holdings Limited,Consumer Cyclical,Personal Services,5446089.0,7435986.0,0.010199999,75822.0,HKD,6.0,1.0,274220.0,0.040999997,NCM,2
+UCAR,U Power Limited,Consumer Cyclical,Auto & Truck Dealerships,5453828.0,1773146.0,0.0097,16252.0,CNY,0.0,0.0,0.0,,NCM,0
+SDOT,Sadot Group Inc.,Consumer Defensive,Farm Products,6091210.0,1710966.0,0.0422,72155.0,USD,0.0,0.0,0.0,,NCM,0
+BIOT,Instinct Bio Technical Company Holdings Inc.,Consumer Defensive,Household & Personal Products,5116777.0,28794472.0,,41460.0,USD,0.0,0.0,0.0,,NGM,0
+EEIQ,EpicQuest Education Group International Limited,Consumer Defensive,Education & Training Services,5088065.0,1646623.0,0.0069999998,7222.0,USD,0.0,0.0,0.0,,NCM,0
+NHTC,Natural Health Trends Corp.,Consumer Cyclical,Internet Retail,4778889.0,8492557.0,0.0025,18275.0,USD,0.0,0.0,0.0,,NCM,1
+VSA,VisionSys AI Inc.,Consumer Defensive,Education & Training Services,4706097.0,2790053.0,0.0094,26254.0,CNY,0.0,0.0,0.0,,NCM,0
+MTEX,"Mannatech, Incorporated",Consumer Defensive,Food Distribution,4725983.0,1930391.0,0.0139,14715.0,USD,0.0,0.0,0.0,,NCM,1
+DSS,"DSS, Inc.",Consumer Cyclical,Packaging & Containers,4537280.0,10042518.0,0.0075,28809.0,USD,0.0,0.0,0.0,,ASE,6
+PRPL,"Purple Innovation, Inc.",Consumer Cyclical,"Furnishings, Fixtures & Appliances",4501544.0,4356909.0,0.051599998,117423.0,USD,153.0,25.0,31968561.0,-1.007,NMS,2
+FAMI,"Farmmi, Inc.",Consumer Defensive,Packaged Foods,4037683.0,37434077.0,0.0434,1625970.0,USD,0.0,0.0,0.0,,NCM,0
+NCRA,"Nocera, Inc.",Consumer Defensive,Packaged Foods,3980466.0,2601612.0,0.026500002,60477.0,USD,20.0,3.0,2949899.0,-1.224,NCM,0
+VEEE,Twin Vee Powercats Co.,Consumer Cyclical,Recreational Vehicles,3930145.0,583974.0,0.0222,12704.0,USD,0.0,0.0,0.0,,NCM,2
+AGRZ,Agroz Inc.,Consumer Defensive,Farm Products,3639281.0,1842674.0,0.0152,22133.0,MYR,0.0,0.0,0.0,,NCM,3
+UZX,Linkage Global Inc,Consumer Cyclical,Internet Retail,3628738.0,3253238.0,0.0039,11662.0,USD,0.0,0.0,0.0,,NCM,1
+JWEL,Jowell Global Ltd.,Consumer Cyclical,Internet Retail,3681577.0,2376131.0,0.0045,7713.0,USD,0.0,0.0,0.0,,NCM,0
+BQ,Boqii Holding Limited,Consumer Cyclical,Specialty Retail,3549594.0,7298128.0,0.0021,14966.0,CNY,0.0,0.0,0.0,,ASE,0
+NCI,Neo-Concept International Group Holdings Limited,Consumer Cyclical,Apparel Manufacturing,3498924.0,1042780.0,0.0226,22485.0,HKD,0.0,0.0,0.0,,NCM,1
+VMAR,Vision Marine Technologies Inc.,Consumer Cyclical,Recreational Vehicles,3362537.0,716959.0,0.0218,15624.0,USD,9.0,8.0,304924.0,-1.3010001,NCM,1
+IBG,Innovation Beverage Group Limited,Consumer Defensive,Beverages - Wineries & Distilleries,3377261.0,4220522.0,0.0089,36510.0,USD,0.0,0.0,0.0,,NCM,0
+MRM,MEDIROM Healthcare Technologies Inc.,Consumer Cyclical,Personal Services,3240195.0,7901950.0,0.001,6634.0,JPY,0.0,0.0,0.0,,NCM,5
+XELB,"Xcel Brands, Inc.",Consumer Cyclical,Apparel Manufacturing,3156093.0,7614217.0,0.0279,153657.0,USD,0.0,0.0,0.0,,NCM,2
+OCG,Oriental Culture Holding LTD,Consumer Cyclical,Internet Retail,3101299.0,1938312.0,0.0372,71722.0,USD,0.0,0.0,0.0,,NCM,2
+FLYE,"Fly-E Group, Inc.",Consumer Cyclical,Auto Manufacturers,3085209.0,1632386.0,0.0499,77606.0,USD,0.0,0.0,0.0,,NCM,0
+LOBO,Lobo Technologies Ltd.,Consumer Cyclical,Auto Manufacturers,3076133.0,1071162.0,0.0179,18892.0,USD,0.0,0.0,0.0,,NCM,0
+MKDW,Landvision Technology Limited,Consumer Cyclical,Auto Parts,2910169.0,1817720.0,0.019199999,34122.0,USD,0.0,0.0,0.0,,NCM,4
+GDHG,Golden Heaven Group Holdings Ltd.,Consumer Cyclical,Leisure,2885307.0,742742.0,0.0004,265.0,USD,0.0,0.0,0.0,,NCM,0
+SEGG,Sports Entertainment Gaming Global Corporation,Consumer Cyclical,Gambling,2859895.0,4205728.0,0.0502,198225.0,USD,16.0,19.0,5391020.0,-1.148,NGM,0
+CGTL,Creative Global Technology Holdings Limited,Consumer Cyclical,Specialty Retail,2726910.0,1152588.0,0.36009997,6934.0,USD,0.0,0.0,0.0,,NCM,0
+SSM,Sono Group N.V.,Consumer Cyclical,Auto Manufacturers,2716905.0,3720162.0,0.0053,17517.0,USD,0.0,0.0,0.0,,NCM,2
+AMSS,"AMASS Brands, Inc.",Consumer Defensive,Beverages - Wineries & Distilleries,2502127.0,12152149.0,,15383.0,USD,0.0,0.0,0.0,,NGM,0
+PAVS,Paranovus Entertainment Technology Ltd.,Consumer Cyclical,Footwear & Accessories,2545770.0,856851.0,0.0182,15608.0,USD,0.0,0.0,0.0,,NCM,0
+EZGO,EZGO Technologies Ltd.,Consumer Cyclical,Recreational Vehicles,2405364.0,1768650.0,0.0095999995,17041.0,USD,0.0,0.0,0.0,,NCM,0
+WBUY,WEBUY GLOBAL LTD.,Consumer Cyclical,Internet Retail,2471978.0,5202808.0,0.045300003,195092.0,USD,0.0,0.0,0.0,,NCM,1
+PASW,"Ping An Biomedical Co., Ltd.",Consumer Cyclical,Textile Manufacturing,2423819.0,2821675.0,0.0050999997,12718.0,CNY,0.0,0.0,0.0,,NCM,0
+ZYN,PTL Limited,,,2305171.0,6140497.0,,,USD,,,,,NCM,1
+YHC,LQR House Inc.,Consumer Defensive,Beverages - Wineries & Distilleries,2073132.0,1303857.0,0.0126,16184.0,USD,25.0,2.0,1763743.0,-1.015,NCM,6
+DBGI,"Digital Brands Group, Inc.",Consumer Cyclical,Apparel Retail,1806246.0,11852012.0,0.2735,795880.0,USD,0.0,0.0,0.0,,NCM,0
+FRSX,Foresight Autonomous Holdings Ltd.,Consumer Cyclical,Auto Parts,1724880.0,4126507.0,0.0039,15848.0,USD,0.0,0.0,0.0,,NCM,0
+GSUN,Golden Sun Technology Group Limited,Consumer Defensive,Education & Training Services,1402036.0,9625870.0,0.1157,1084060.0,USD,0.0,0.0,0.0,,NCM,0
+CRMT,"America's Car-Mart, Inc.",Consumer Cyclical,Auto & Truck Dealerships,1308307.0,8338478.0,0.3789,2238812.0,USD,0.0,0.0,0.0,,NMS,1
+FFAI,Faraday Future Intelligent Electric Inc.,Consumer Cyclical,Auto Manufacturers,1204381.0,12771760.0,0.38990003,4977063.0,USD,0.0,0.0,0.0,,NCM,2
+ATPC,Agape ATP Corporation,Consumer Defensive,Packaged Foods,1190745.0,1000626.0,0.0017,1686.0,USD,0.0,0.0,0.0,,NCM,0
+RKDA,"Arcadia Biosciences, Inc.",Consumer Defensive,Packaged Foods,1133588.0,6065211.0,0.0394,238824.0,USD,0.0,0.0,0.0,,NCM,0
+MYSZ,"My Size, Inc.",Consumer Cyclical,Apparel Retail,1115548.0,1312256.0,0.0495,54341.0,USD,24.0,9.0,9072554.0,-1.014,NCM,1
+IPW,iPower Inc.,Consumer Cyclical,Internet Retail,1030987.0,802325.0,0.0996,64141.0,USD,14.0,1.0,368491.0,-1.002,NCM,0
+STKH,Steakholder Foods Ltd.,Consumer Defensive,Packaged Foods,1022434.0,681623.0,0.1492,33208.0,USD,0.0,0.0,0.0,,NCM,2
+DCX,Digital Currency X Technology Inc.,Consumer Cyclical,Auto Manufacturers,1039260.0,3434428.0,0.0058,19868.0,USD,0.0,0.0,0.0,,NCM,4
+TWG,Top Wealth Group Holding Limited,Consumer Defensive,Food Distribution,1004948.0,595798.0,0.045500003,23543.0,USD,0.0,0.0,0.0,,NCM,0
+EDBL,Edible Garden AG Incorporated,Consumer Defensive,Farm Products,971972.0,504135.0,0.038399998,19352.0,USD,26.0,2.0,808004.0,-1.0419999,NCM,0
+MSS,Maison Solutions Inc.,Consumer Defensive,Grocery Stores,905360.0,810539.0,0.0809,46003.0,USD,7.0,4.0,-62651.0,-0.231,NCM,0
+JDZG,JIADE Limited,Consumer Defensive,Education & Training Services,871008.0,10087303.0,0.0336,190848.0,CNY,0.0,0.0,0.0,,NCM,0
+TRNR,Interactive Strength Inc.,Consumer Cyclical,Personal Services,833356.0,1634032.0,0.020499999,33144.0,USD,11.0,2.0,541167.0,-10.318001,NCM,0
+XXII,"22nd Century Group, Inc.",Consumer Defensive,Tobacco,779438.0,3210207.0,0.0221,71006.0,USD,76.0,7.0,7914028.0,-1.0,NCM,0
+NEXR,Nexera Technologies Ltd,Consumer Cyclical,Internet Retail,725357.0,527533.0,0.0286,15076.0,USD,1.0,1.0,798002.0,-1.0,NCM,3
+KIDZ,KIDZ AI Inc.,Consumer Defensive,Education & Training Services,645914.0,1024389.0,0.0698,71438.0,USD,0.0,0.0,0.0,,NCM,3
+GNLN,"Greenlane Holdings, Inc.",Consumer Defensive,Tobacco,591693.0,1073464.0,0.0056,4925.0,USD,0.0,0.0,0.0,,NCM,0
+FMFC,Kandal M Venture Limited,Consumer Cyclical,Footwear & Accessories,541660.0,417374.0,0.0539,4821.0,USD,0.0,0.0,0.0,,NCM,0
+FCHL,Fitness Champs Holdings Limited,Consumer Defensive,Education & Training Services,129532.0,15585106.0,0.0585,75983.0,SGD,0.0,0.0,0.0,,NCM,0
+CHSN,Chanson International Holding,Consumer Cyclical,Restaurants,114958.0,2321682.0,0.0866,201003.0,USD,0.0,0.0,0.0,,NCM,0
+HOVNP,"Hovnanian Enterprises, Inc. PFD DEP1/1000A",,,,147366000.0,,,USD,,,,,NGM,0
+AIIOW,Robo.ai Inc.,,,,,,,USD,0.0,0.0,0.0,,NCM,0
+ZOOZW,ZOOZ Strategy Ltd.,,,,,,,USD,0.0,0.0,0.0,,NCM,1
+WHR-PA,Whirlpool Corp,,,,,,,,,,,,NYQ,1
